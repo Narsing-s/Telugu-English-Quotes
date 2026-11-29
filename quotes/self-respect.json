@@ -245,5 +245,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0020",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన సమయం ఇచ్చిన మన విలువను కాపాడుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, protecting our worth from our time stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0021",
+    "category": "self-respect",
+    "telugu": "ప్రతి మన సమయం వెనుక మన విలువను కాపాడుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our time, there is protecting our worth waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -349,5 +349,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0028",
+    "category": "memories",
+    "telugu": "కొన్ని నిశ్శబ్ద క్షణాలు మనకు మనసుకు ఓదార్పును నేర్పిస్తాయి.",
+    "english": "Some silent moments teach us comfort to the heart.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0029",
+    "category": "memories",
+    "telugu": "కాలం మారినా, నిశ్శబ్ద క్షణాలు ఇచ్చిన మనసుకు ఓదార్పును మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, comfort to the heart from silent moments stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0030",
+    "category": "memories",
+    "telugu": "ప్రతి నిశ్శబ్ద క్షణాలు వెనుక మనసుకు ఓదార్పును దాగి ఉంటుంది.",
+    "english": "Behind every silent moments, there is comfort to the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

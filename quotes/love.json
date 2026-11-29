@@ -336,5 +336,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0027",
+    "category": "love",
+    "telugu": "ప్రతి చిన్న బహుమతి వెనుక పంచుకోవడంలోని ఆనందాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a small gift, there is the joy of sharing waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0028",
+    "category": "love",
+    "telugu": "కొన్ని గౌరవంతో కూడిన బంధం మనకు నమ్మకానికి బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some a respectful bond teach us the strength of trust.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0029",
+    "category": "love",
+    "telugu": "కాలం మారినా, గౌరవంతో కూడిన బంధం ఇచ్చిన నమ్మకానికి బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the strength of trust from a respectful bond stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

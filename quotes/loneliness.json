@@ -245,5 +245,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0020",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, దూరమైన మనుషులు ఇచ్చిన మనసుకు ఓదార్పును మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, comfort to the heart from people who drifted away stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0021",
+    "category": "loneliness",
+    "telugu": "ప్రతి దూరమైన మనుషులు వెనుక మనసుకు ఓదార్పును దాగి ఉంటుంది.",
+    "english": "Behind every people who drifted away, there is comfort to the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

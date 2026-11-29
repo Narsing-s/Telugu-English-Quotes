@@ -245,5 +245,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0020",
+    "category": "devotional",
+    "telugu": "కాలం మారినా, మనస్ఫూర్తి పిలుపు ఇచ్చిన ఆశను నిలిపే శక్తిని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, strength to keep hope from a heartfelt prayer stays with us.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0021",
+    "category": "devotional",
+    "telugu": "ప్రతి మనస్ఫూర్తి పిలుపు వెనుక ఆశను నిలిపే శక్తిని దాగి ఉంటుంది.",
+    "english": "Behind every a heartfelt prayer, there is strength to keep hope waiting to be understood.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -245,5 +245,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0020",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, ఒంటరి రాత్రి ఇచ్చిన మన విలువను గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, recognizing our worth from a lonely night stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0021",
+    "category": "heartbreak",
+    "telugu": "ప్రతి ఒంటరి రాత్రి వెనుక మన విలువను గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a lonely night, there is recognizing our worth waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

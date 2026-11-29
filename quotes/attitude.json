@@ -245,5 +245,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0020",
+    "category": "attitude",
+    "telugu": "కాలం మారినా, మన సమయం ఇచ్చిన హద్దులను కాపాడుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, protecting boundaries from our time stays with us.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0021",
+    "category": "attitude",
+    "telugu": "ప్రతి మన సమయం వెనుక హద్దులను కాపాడుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our time, there is protecting boundaries waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

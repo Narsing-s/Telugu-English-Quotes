@@ -245,5 +245,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0020",
+    "category": "life",
+    "telugu": "కాలం మారినా, నెమ్మదైన అడుగు ఇచ్చిన మళ్లీ ప్రయత్నించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, trying again from a slow step stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0021",
+    "category": "life",
+    "telugu": "ప్రతి నెమ్మదైన అడుగు వెనుక మళ్లీ ప్రయత్నించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a slow step, there is trying again waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

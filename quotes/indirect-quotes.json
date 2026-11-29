@@ -245,5 +245,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0020",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, చిన్న సంకేతం ఇచ్చిన సమాధానం చెప్పగలదు మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, can speak for itself from a subtle sign stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0021",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి చిన్న సంకేతం వెనుక సమాధానం చెప్పగలదు దాగి ఉంటుంది.",
+    "english": "Behind every a subtle sign, there is can speak for itself waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -245,5 +245,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0020",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, విఫలమైన ప్రయత్నం ఇచ్చిన విజయానికి పునాదిని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the foundation of success from a failed attempt stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0021",
+    "category": "motivation",
+    "telugu": "ప్రతి విఫలమైన ప్రయత్నం వెనుక విజయానికి పునాదిని దాగి ఉంటుంది.",
+    "english": "Behind every a failed attempt, there is the foundation of success waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

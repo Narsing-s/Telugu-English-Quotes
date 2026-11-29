@@ -410,5 +410,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0032",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, ముగిసిన స్నేహం ఇచ్చిన మనశ్శాంతిని కాపాడుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, protecting peace of mind from an ended friendship stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0033",
+    "category": "friendship-break",
+    "telugu": "ప్రతి ముగిసిన స్నేహం వెనుక మనశ్శాంతిని కాపాడుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an ended friendship, there is protecting peace of mind waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0034",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మారిపోయిన మాటలు మనకు కొత్త ఆరంభాన్ని నేర్పిస్తాయి.",
+    "english": "Some changed words teach us a fresh beginning.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
