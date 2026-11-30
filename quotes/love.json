@@ -375,5 +375,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0030",
+    "category": "love",
+    "telugu": "ప్రతి గౌరవంతో కూడిన బంధం వెనుక నమ్మకానికి బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a respectful bond, there is the strength of trust waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0031",
+    "category": "love",
+    "telugu": "కొన్ని నిజమైన ప్రేమ మనకు చిన్న విషయాల విలువను నేర్పిస్తాయి.",
+    "english": "Some true love teach us the value of little things.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0032",
+    "category": "love",
+    "telugu": "కాలం మారినా, నిజమైన ప్రేమ ఇచ్చిన చిన్న విషయాల విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of little things from true love stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

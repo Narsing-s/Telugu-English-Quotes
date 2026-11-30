@@ -271,5 +271,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0022",
+    "category": "attitude",
+    "telugu": "కొన్ని మన లక్ష్యం మనకు స్వతంత్రతను నేర్పిస్తాయి.",
+    "english": "Some our goal teach us independence.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0023",
+    "category": "attitude",
+    "telugu": "కాలం మారినా, మన లక్ష్యం ఇచ్చిన స్వతంత్రతను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, independence from our goal stays with us.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

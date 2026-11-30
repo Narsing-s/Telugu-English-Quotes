@@ -271,5 +271,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0022",
+    "category": "self-respect",
+    "telugu": "కొన్ని నిజాయితీ మనకు ధైర్యంగా ముందుకు సాగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some honesty teach us moving forward confidently.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0023",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, నిజాయితీ ఇచ్చిన ధైర్యంగా ముందుకు సాగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, moving forward confidently from honesty stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

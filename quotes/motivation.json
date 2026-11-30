@@ -271,5 +271,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0022",
+    "category": "motivation",
+    "telugu": "కొన్ని నిరంతర సాధన మనకు ప్రయత్నం విలువను నేర్పిస్తాయి.",
+    "english": "Some consistent practice teach us the value of effort.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0023",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, నిరంతర సాధన ఇచ్చిన ప్రయత్నం విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of effort from consistent practice stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

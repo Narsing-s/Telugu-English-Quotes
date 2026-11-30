@@ -271,5 +271,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0022",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని నిశ్శబ్ద సమాధానం మనకు నిశ్శబ్దంగా గుర్తు చేస్తుంది నేర్పిస్తాయి.",
+    "english": "Some a silent reply teach us quietly reminds us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0023",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, నిశ్శబ్ద సమాధానం ఇచ్చిన నిశ్శబ్దంగా గుర్తు చేస్తుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, quietly reminds us from a silent reply stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

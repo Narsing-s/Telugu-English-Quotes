@@ -271,5 +271,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0022",
+    "category": "loneliness",
+    "telugu": "కొన్ని ఒంటరి ప్రయాణం మనకు ఆశను నిలుపుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a journey alone teach us keeping hope alive.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0023",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, ఒంటరి ప్రయాణం ఇచ్చిన ఆశను నిలుపుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, keeping hope alive from a journey alone stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

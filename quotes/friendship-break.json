@@ -449,5 +449,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0035",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మారిపోయిన మాటలు ఇచ్చిన కొత్త ఆరంభాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, a fresh beginning from changed words stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0036",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మారిపోయిన మాటలు వెనుక కొత్త ఆరంభాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every changed words, there is a fresh beginning waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0037",
+    "category": "friendship-break",
+    "telugu": "కొన్ని దూరమైన మిత్రుడు మనకు ఒంటరిగా ఎదగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a distant friend teach us growing independently.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

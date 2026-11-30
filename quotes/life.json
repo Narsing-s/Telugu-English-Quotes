@@ -271,5 +271,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0022",
+    "category": "life",
+    "telugu": "కొన్ని మన నిర్ణయం మనకు మన బలాన్ని గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our decision teach us recognizing our strength.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0023",
+    "category": "life",
+    "telugu": "కాలం మారినా, మన నిర్ణయం ఇచ్చిన మన బలాన్ని గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, recognizing our strength from our decision stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

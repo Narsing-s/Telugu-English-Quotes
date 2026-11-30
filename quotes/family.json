@@ -271,5 +271,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0022",
+    "category": "family",
+    "telugu": "కొన్ని అక్కచెల్లెళ్ల అనుబంధం మనకు బంధాల గొప్పతనాన్ని నేర్పిస్తాయి.",
+    "english": "Some the bond between sisters teach us the beauty of family bonds.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0023",
+    "category": "family",
+    "telugu": "కాలం మారినా, అక్కచెల్లెళ్ల అనుబంధం ఇచ్చిన బంధాల గొప్పతనాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the beauty of family bonds from the bond between sisters stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

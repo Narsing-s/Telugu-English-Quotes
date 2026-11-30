@@ -271,5 +271,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0022",
+    "category": "devotional",
+    "telugu": "కొన్ని ధర్మ మార్గం మనకు ప్రేమను పంచడాన్ని నేర్పిస్తాయి.",
+    "english": "Some the path of dharma teach us sharing love.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0023",
+    "category": "devotional",
+    "telugu": "కాలం మారినా, ధర్మ మార్గం ఇచ్చిన ప్రేమను పంచడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, sharing love from the path of dharma stays with us.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
