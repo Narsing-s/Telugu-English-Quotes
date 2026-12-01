@@ -297,5 +297,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0024",
+    "category": "devotional",
+    "telugu": "ప్రతి ధర్మ మార్గం వెనుక ప్రేమను పంచడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the path of dharma, there is sharing love waiting to be understood.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0025",
+    "category": "devotional",
+    "telugu": "కొన్ని దైవ స్మరణ మనకు మంచి మార్గాన్ని నేర్పిస్తాయి.",
+    "english": "Some remembrance of the divine teach us the right path.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -297,5 +297,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0024",
+    "category": "motivation",
+    "telugu": "ప్రతి నిరంతర సాధన వెనుక ప్రయత్నం విలువను దాగి ఉంటుంది.",
+    "english": "Behind every consistent practice, there is the value of effort waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0025",
+    "category": "motivation",
+    "telugu": "కొన్ని మన లక్ష్యం మనకు పట్టుదల గొప్పతనాన్ని నేర్పిస్తాయి.",
+    "english": "Some our goal teach us the power of persistence.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

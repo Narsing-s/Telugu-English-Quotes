@@ -297,5 +297,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0024",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి నిశ్శబ్ద సమాధానం వెనుక నిశ్శబ్దంగా గుర్తు చేస్తుంది దాగి ఉంటుంది.",
+    "english": "Behind every a silent reply, there is quietly reminds us waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0025",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని మారిన ప్రాధాన్యత మనకు సమయంతో అర్థమవుతుంది నేర్పిస్తాయి.",
+    "english": "Some a changed priority teach us becomes clear with time.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

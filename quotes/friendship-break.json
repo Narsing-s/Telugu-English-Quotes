@@ -488,5 +488,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0038",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, దూరమైన మిత్రుడు ఇచ్చిన ఒంటరిగా ఎదగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, growing independently from a distant friend stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0039",
+    "category": "friendship-break",
+    "telugu": "ప్రతి దూరమైన మిత్రుడు వెనుక ఒంటరిగా ఎదగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a distant friend, there is growing independently waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0040",
+    "category": "friendship-break",
+    "telugu": "కొన్ని చెదిరిన నమ్మకం మనకు గతం నుంచి నేర్చుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some broken trust teach us learning from the past.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

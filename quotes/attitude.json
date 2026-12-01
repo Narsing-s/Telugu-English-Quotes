@@ -297,5 +297,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0024",
+    "category": "attitude",
+    "telugu": "ప్రతి మన లక్ష్యం వెనుక స్వతంత్రతను దాగి ఉంటుంది.",
+    "english": "Behind every our goal, there is independence waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0025",
+    "category": "attitude",
+    "telugu": "కొన్ని ధైర్యమైన అడుగు మనకు నిలకడను నేర్పిస్తాయి.",
+    "english": "Some a bold step teach us consistency.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

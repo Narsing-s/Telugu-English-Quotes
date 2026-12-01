@@ -297,5 +297,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0024",
+    "category": "life",
+    "telugu": "ప్రతి మన నిర్ణయం వెనుక మన బలాన్ని గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our decision, there is recognizing our strength waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0025",
+    "category": "life",
+    "telugu": "కొన్ని ఓటమి తర్వాతి రోజు మనకు చిన్న విజయాన్ని గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some the day after failure teach us noticing small victories.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

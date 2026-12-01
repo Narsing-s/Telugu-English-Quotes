@@ -414,5 +414,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0033",
+    "category": "love",
+    "telugu": "ప్రతి నిజమైన ప్రేమ వెనుక చిన్న విషయాల విలువను దాగి ఉంటుంది.",
+    "english": "Behind every true love, there is the value of little things waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0034",
+    "category": "love",
+    "telugu": "కొన్ని చిన్న శ్రద్ధ మనకు కలిసి ఎదగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some small acts of care teach us growing together.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0035",
+    "category": "love",
+    "telugu": "కాలం మారినా, చిన్న శ్రద్ధ ఇచ్చిన కలిసి ఎదగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, growing together from small acts of care stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -297,5 +297,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0024",
+    "category": "heartbreak",
+    "telugu": "ప్రతి చివరి సందేశం వెనుక మనలోని ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the last message, there is inner courage waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0025",
+    "category": "heartbreak",
+    "telugu": "కొన్ని నిశ్శబ్ద వీడ్కోలు మనకు నిశ్శబ్దంలో బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some a silent goodbye teach us strength in silence.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

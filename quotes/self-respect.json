@@ -297,5 +297,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0024",
+    "category": "self-respect",
+    "telugu": "ప్రతి నిజాయితీ వెనుక ధైర్యంగా ముందుకు సాగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every honesty, there is moving forward confidently waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0025",
+    "category": "self-respect",
+    "telugu": "కొన్ని మన అవసరాలు మనకు గౌరవంగా జీవించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our needs teach us living with dignity.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

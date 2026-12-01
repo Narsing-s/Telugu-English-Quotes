@@ -297,5 +297,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0024",
+    "category": "family",
+    "telugu": "ప్రతి అక్కచెల్లెళ్ల అనుబంధం వెనుక బంధాల గొప్పతనాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the bond between sisters, there is the beauty of family bonds waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0025",
+    "category": "family",
+    "telugu": "కొన్ని అన్నదమ్ముల ప్రేమ మనకు ఒకరికొకరు తోడుగా ఉండడాన్ని నేర్పిస్తాయి.",
+    "english": "Some brotherly love teach us supporting one another.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
