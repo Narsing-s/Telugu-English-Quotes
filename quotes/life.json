@@ -323,5 +323,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0026",
+    "category": "life",
+    "telugu": "కాలం మారినా, ఓటమి తర్వాతి రోజు ఇచ్చిన చిన్న విజయాన్ని గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, noticing small victories from the day after failure stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0027",
+    "category": "life",
+    "telugu": "ప్రతి ఓటమి తర్వాతి రోజు వెనుక చిన్న విజయాన్ని గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the day after failure, there is noticing small victories waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -466,5 +466,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0037",
+    "category": "friendship",
+    "telugu": "కొన్ని కష్టకాలంలో తోడు మనకు మాటలకంటే పనుల విలువను నేర్పిస్తాయి.",
+    "english": "Some support in hard times teach us actions over words.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0038",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, కష్టకాలంలో తోడు ఇచ్చిన మాటలకంటే పనుల విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, actions over words from support in hard times stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0039",
+    "category": "friendship",
+    "telugu": "ప్రతి కష్టకాలంలో తోడు వెనుక మాటలకంటే పనుల విలువను దాగి ఉంటుంది.",
+    "english": "Behind every support in hard times, there is actions over words waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

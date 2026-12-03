@@ -323,5 +323,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0026",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, మారిన ప్రాధాన్యత ఇచ్చిన సమయంతో అర్థమవుతుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, becomes clear with time from a changed priority stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0027",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి మారిన ప్రాధాన్యత వెనుక సమయంతో అర్థమవుతుంది దాగి ఉంటుంది.",
+    "english": "Behind every a changed priority, there is becomes clear with time waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

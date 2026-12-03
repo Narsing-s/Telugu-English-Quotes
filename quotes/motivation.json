@@ -323,5 +323,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0026",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, మన లక్ష్యం ఇచ్చిన పట్టుదల గొప్పతనాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the power of persistence from our goal stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0027",
+    "category": "motivation",
+    "telugu": "ప్రతి మన లక్ష్యం వెనుక పట్టుదల గొప్పతనాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our goal, there is the power of persistence waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

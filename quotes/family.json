@@ -323,5 +323,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0026",
+    "category": "family",
+    "telugu": "కాలం మారినా, అన్నదమ్ముల ప్రేమ ఇచ్చిన ఒకరికొకరు తోడుగా ఉండడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, supporting one another from brotherly love stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0027",
+    "category": "family",
+    "telugu": "ప్రతి అన్నదమ్ముల ప్రేమ వెనుక ఒకరికొకరు తోడుగా ఉండడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every brotherly love, there is supporting one another waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

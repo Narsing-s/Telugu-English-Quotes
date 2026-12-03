@@ -466,5 +466,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0037",
+    "category": "memories",
+    "telugu": "కొన్ని మధుర క్షణాలు మనకు మనుషుల విలువను నేర్పిస్తాయి.",
+    "english": "Some sweet moments teach us the value of people.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0038",
+    "category": "memories",
+    "telugu": "కాలం మారినా, మధుర క్షణాలు ఇచ్చిన మనుషుల విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of people from sweet moments stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0039",
+    "category": "memories",
+    "telugu": "ప్రతి మధుర క్షణాలు వెనుక మనుషుల విలువను దాగి ఉంటుంది.",
+    "english": "Behind every sweet moments, there is the value of people waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

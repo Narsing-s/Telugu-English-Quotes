@@ -527,5 +527,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0041",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, చెదిరిన నమ్మకం ఇచ్చిన గతం నుంచి నేర్చుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, learning from the past from broken trust stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0042",
+    "category": "friendship-break",
+    "telugu": "ప్రతి చెదిరిన నమ్మకం వెనుక గతం నుంచి నేర్చుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every broken trust, there is learning from the past waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0043",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మౌనంగా మారిన బంధం మనకు మనసును బలపరచడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a silent bond teach us strengthening the heart.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
