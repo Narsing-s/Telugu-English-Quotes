@@ -349,5 +349,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0028",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని ఒక చిన్న గుర్తు మనకు మనుషుల నిజ స్వభావాన్ని తెలియజేస్తుంది నేర్పిస్తాయి.",
+    "english": "Some a small sign teach us reveals people's true nature.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0029",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, ఒక చిన్న గుర్తు ఇచ్చిన మనుషుల నిజ స్వభావాన్ని తెలియజేస్తుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, reveals people's true nature from a small sign stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

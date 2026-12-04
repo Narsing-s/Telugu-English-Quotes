@@ -566,5 +566,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0044",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మౌనంగా మారిన బంధం ఇచ్చిన మనసును బలపరచడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, strengthening the heart from a silent bond stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0045",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మౌనంగా మారిన బంధం వెనుక మనసును బలపరచడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a silent bond, there is strengthening the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0046",
+    "category": "friendship-break",
+    "telugu": "కొన్ని పాత పరిచయం మనకు క్షమించి ముందుకు సాగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some an old connection teach us forgiving and moving on.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

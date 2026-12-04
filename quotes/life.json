@@ -349,5 +349,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0028",
+    "category": "life",
+    "telugu": "కొన్ని సాధారణ క్షణం మనకు మనల్ని మనం తెలుసుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some an ordinary moment teach us knowing ourselves.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0029",
+    "category": "life",
+    "telugu": "కాలం మారినా, సాధారణ క్షణం ఇచ్చిన మనల్ని మనం తెలుసుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, knowing ourselves from an ordinary moment stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

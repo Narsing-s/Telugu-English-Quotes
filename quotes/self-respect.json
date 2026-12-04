@@ -349,5 +349,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0028",
+    "category": "self-respect",
+    "telugu": "కొన్ని మన గౌరవం మనకు ఆరోగ్యకరమైన హద్దులను నేర్పిస్తాయి.",
+    "english": "Some our dignity teach us healthy boundaries.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0029",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన గౌరవం ఇచ్చిన ఆరోగ్యకరమైన హద్దులను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, healthy boundaries from our dignity stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

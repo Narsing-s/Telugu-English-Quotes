@@ -349,5 +349,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0028",
+    "category": "family",
+    "telugu": "కొన్ని కుటుంబ ఐక్యత మనకు త్యాగం విలువను నేర్పిస్తాయి.",
+    "english": "Some family unity teach us the value of sacrifice.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0029",
+    "category": "family",
+    "telugu": "కాలం మారినా, కుటుంబ ఐక్యత ఇచ్చిన త్యాగం విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of sacrifice from family unity stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

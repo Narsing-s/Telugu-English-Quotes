@@ -349,5 +349,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0028",
+    "category": "heartbreak",
+    "telugu": "కొన్ని దాచుకున్న భావాలు మనకు విడిచిపెట్టే ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some hidden feelings teach us the courage to let go.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0029",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, దాచుకున్న భావాలు ఇచ్చిన విడిచిపెట్టే ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the courage to let go from hidden feelings stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

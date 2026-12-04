@@ -349,5 +349,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0028",
+    "category": "attitude",
+    "telugu": "కొన్ని మన వ్యక్తిత్వం మనకు గౌరవాన్ని సంపాదించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our character teach us earning respect.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0029",
+    "category": "attitude",
+    "telugu": "కాలం మారినా, మన వ్యక్తిత్వం ఇచ్చిన గౌరవాన్ని సంపాదించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, earning respect from our character stays with us.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

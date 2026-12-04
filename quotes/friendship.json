@@ -505,5 +505,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0040",
+    "category": "friendship",
+    "telugu": "కొన్ని పంచుకున్న నవ్వులు మనకు మనసుకు ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some shared laughter teach us courage to the heart.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0041",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, పంచుకున్న నవ్వులు ఇచ్చిన మనసుకు ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, courage to the heart from shared laughter stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0042",
+    "category": "friendship",
+    "telugu": "ప్రతి పంచుకున్న నవ్వులు వెనుక మనసుకు ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every shared laughter, there is courage to the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

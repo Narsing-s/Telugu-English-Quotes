@@ -492,5 +492,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0039",
+    "category": "love",
+    "telugu": "ప్రతి ప్రియమైన వ్యక్తి వెనుక ఒకరినొకరు అర్థం చేసుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a loved one, there is understanding one another waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0040",
+    "category": "love",
+    "telugu": "కొన్ని కలిసి గడిపిన క్షణం మనకు గౌరవం ప్రాముఖ్యతను నేర్పిస్తాయి.",
+    "english": "Some a moment together teach us the importance of respect.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0041",
+    "category": "love",
+    "telugu": "కాలం మారినా, కలిసి గడిపిన క్షణం ఇచ్చిన గౌరవం ప్రాముఖ్యతను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the importance of respect from a moment together stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

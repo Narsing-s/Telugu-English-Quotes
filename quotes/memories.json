@@ -505,5 +505,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0040",
+    "category": "memories",
+    "telugu": "కొన్ని చెప్పని కథలు మనకు ఒక కొత్త పాఠాన్ని నేర్పిస్తాయి.",
+    "english": "Some untold stories teach us a new lesson.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0041",
+    "category": "memories",
+    "telugu": "కాలం మారినా, చెప్పని కథలు ఇచ్చిన ఒక కొత్త పాఠాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, a new lesson from untold stories stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0042",
+    "category": "memories",
+    "telugu": "ప్రతి చెప్పని కథలు వెనుక ఒక కొత్త పాఠాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every untold stories, there is a new lesson waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

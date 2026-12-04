@@ -349,5 +349,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0028",
+    "category": "motivation",
+    "telugu": "కొన్ని ఆత్మవిశ్వాసం మనకు ఓటమిని దాటే శక్తిని నేర్పిస్తాయి.",
+    "english": "Some self-belief teach us strength to overcome failure.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0029",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, ఆత్మవిశ్వాసం ఇచ్చిన ఓటమిని దాటే శక్తిని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, strength to overcome failure from self-belief stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
