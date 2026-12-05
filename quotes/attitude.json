@@ -375,5 +375,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0030",
+    "category": "attitude",
+    "telugu": "ప్రతి మన వ్యక్తిత్వం వెనుక గౌరవాన్ని సంపాదించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our character, there is earning respect waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0031",
+    "category": "attitude",
+    "telugu": "కొన్ని ఆత్మవిశ్వాసం మనకు అవసరమైనప్పుడు మాట్లాడడాన్ని నేర్పిస్తాయి.",
+    "english": "Some self-confidence teach us speaking when it matters.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

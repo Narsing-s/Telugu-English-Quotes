@@ -544,5 +544,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0043",
+    "category": "friendship",
+    "telugu": "కొన్ని నమ్మకమైన మిత్రుడు మనకు జీవితాంతం నిలిచే గుర్తును నేర్పిస్తాయి.",
+    "english": "Some a trusted friend teach us a lasting memory.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0044",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, నమ్మకమైన మిత్రుడు ఇచ్చిన జీవితాంతం నిలిచే గుర్తును మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, a lasting memory from a trusted friend stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0045",
+    "category": "friendship",
+    "telugu": "ప్రతి నమ్మకమైన మిత్రుడు వెనుక జీవితాంతం నిలిచే గుర్తును దాగి ఉంటుంది.",
+    "english": "Behind every a trusted friend, there is a lasting memory waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

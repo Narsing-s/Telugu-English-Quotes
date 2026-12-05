@@ -375,5 +375,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0030",
+    "category": "loneliness",
+    "telugu": "ప్రతి మనతో మనం గడిపే క్షణం వెనుక స్వీయ ప్రేమను దాగి ఉంటుంది.",
+    "english": "Behind every a moment with ourselves, there is self-love waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0031",
+    "category": "loneliness",
+    "telugu": "కొన్ని ఒంటరి సాయంత్రం మనకు అంతరంగ బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some a lonely evening teach us inner strength.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

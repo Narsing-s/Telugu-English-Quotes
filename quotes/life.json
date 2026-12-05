@@ -375,5 +375,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0030",
+    "category": "life",
+    "telugu": "ప్రతి సాధారణ క్షణం వెనుక మనల్ని మనం తెలుసుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an ordinary moment, there is knowing ourselves waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0031",
+    "category": "life",
+    "telugu": "కొన్ని జీవిత ప్రయాణం మనకు మార్పును అంగీకరించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some the journey of life teach us accepting change.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -375,5 +375,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0030",
+    "category": "devotional",
+    "telugu": "ప్రతి కృతజ్ఞత భావం వెనుక వినయాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a grateful heart, there is humility waiting to be understood.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0031",
+    "category": "devotional",
+    "telugu": "కొన్ని దైవంపై నమ్మకం మనకు కష్టాలను ఎదుర్కొనే ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some faith in God teach us courage to face hardship.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

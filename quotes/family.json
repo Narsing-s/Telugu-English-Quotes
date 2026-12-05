@@ -375,5 +375,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0030",
+    "category": "family",
+    "telugu": "ప్రతి కుటుంబ ఐక్యత వెనుక త్యాగం విలువను దాగి ఉంటుంది.",
+    "english": "Behind every family unity, there is the value of sacrifice waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0031",
+    "category": "family",
+    "telugu": "కొన్ని కుటుంబ ప్రేమ మనకు కృతజ్ఞతను నేర్పిస్తాయి.",
+    "english": "Some family love teach us gratitude.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

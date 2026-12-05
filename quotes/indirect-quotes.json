@@ -375,5 +375,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0030",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి ఒక చిన్న గుర్తు వెనుక మనుషుల నిజ స్వభావాన్ని తెలియజేస్తుంది దాగి ఉంటుంది.",
+    "english": "Behind every a small sign, there is reveals people's true nature waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0031",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని కొన్ని మాటలు మనకు మనసులోని నిజాన్ని చూపిస్తుంది నేర్పిస్తాయి.",
+    "english": "Some some words teach us shows the truth in the heart.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

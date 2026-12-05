@@ -605,5 +605,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0047",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, పాత పరిచయం ఇచ్చిన క్షమించి ముందుకు సాగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, forgiving and moving on from an old connection stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0048",
+    "category": "friendship-break",
+    "telugu": "ప్రతి పాత పరిచయం వెనుక క్షమించి ముందుకు సాగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an old connection, there is forgiving and moving on waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0049",
+    "category": "friendship-break",
+    "telugu": "కొన్ని చెప్పని బాధ మనకు మన విలువను గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some unspoken hurt teach us recognizing our worth.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

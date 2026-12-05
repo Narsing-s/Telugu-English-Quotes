@@ -375,5 +375,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0030",
+    "category": "self-respect",
+    "telugu": "ప్రతి మన గౌరవం వెనుక ఆరోగ్యకరమైన హద్దులను దాగి ఉంటుంది.",
+    "english": "Behind every our dignity, there is healthy boundaries waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0031",
+    "category": "self-respect",
+    "telugu": "కొన్ని ఆత్మగౌరవం మనకు అవసరమైన చోట వద్దనడాన్ని నేర్పిస్తాయి.",
+    "english": "Some self-respect teach us saying no when needed.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

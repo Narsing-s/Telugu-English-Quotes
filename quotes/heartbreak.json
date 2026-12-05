@@ -375,5 +375,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0030",
+    "category": "heartbreak",
+    "telugu": "ప్రతి దాచుకున్న భావాలు వెనుక విడిచిపెట్టే ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every hidden feelings, there is the courage to let go waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0031",
+    "category": "heartbreak",
+    "telugu": "కొన్ని విరిగిన హృదయం మనకు మనసును నయం చేసుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a broken heart teach us healing the heart.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

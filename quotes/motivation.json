@@ -375,5 +375,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0030",
+    "category": "motivation",
+    "telugu": "ప్రతి ఆత్మవిశ్వాసం వెనుక ఓటమిని దాటే శక్తిని దాగి ఉంటుంది.",
+    "english": "Behind every self-belief, there is strength to overcome failure waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0031",
+    "category": "motivation",
+    "telugu": "కొన్ని చిన్న ప్రయత్నం మనకు మన సామర్థ్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some a small effort teach us our potential.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
