@@ -401,5 +401,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0032",
+    "category": "life",
+    "telugu": "కాలం మారినా, జీవిత ప్రయాణం ఇచ్చిన మార్పును అంగీకరించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, accepting change from the journey of life stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0033",
+    "category": "life",
+    "telugu": "ప్రతి జీవిత ప్రయాణం వెనుక మార్పును అంగీకరించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the journey of life, there is accepting change waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

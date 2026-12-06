@@ -401,5 +401,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0032",
+    "category": "family",
+    "telugu": "కాలం మారినా, కుటుంబ ప్రేమ ఇచ్చిన కృతజ్ఞతను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, gratitude from family love stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0033",
+    "category": "family",
+    "telugu": "ప్రతి కుటుంబ ప్రేమ వెనుక కృతజ్ఞతను దాగి ఉంటుంది.",
+    "english": "Behind every family love, there is gratitude waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

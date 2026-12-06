@@ -401,5 +401,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0032",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, ఆత్మగౌరవం ఇచ్చిన అవసరమైన చోట వద్దనడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, saying no when needed from self-respect stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0033",
+    "category": "self-respect",
+    "telugu": "ప్రతి ఆత్మగౌరవం వెనుక అవసరమైన చోట వద్దనడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every self-respect, there is saying no when needed waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

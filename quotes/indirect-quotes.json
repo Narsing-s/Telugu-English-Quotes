@@ -401,5 +401,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0032",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, కొన్ని మాటలు ఇచ్చిన మనసులోని నిజాన్ని చూపిస్తుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, shows the truth in the heart from some words stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0033",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి కొన్ని మాటలు వెనుక మనసులోని నిజాన్ని చూపిస్తుంది దాగి ఉంటుంది.",
+    "english": "Behind every some words, there is shows the truth in the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

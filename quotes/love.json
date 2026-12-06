@@ -570,5 +570,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0045",
+    "category": "love",
+    "telugu": "ప్రతి ఆప్యాయమైన మాట వెనుక ప్రేమకు అర్థాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an affectionate word, there is the meaning of love waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0046",
+    "category": "love",
+    "telugu": "కొన్ని నమ్మకమైన తోడు మనకు పంచుకోవడంలోని ఆనందాన్ని నేర్పిస్తాయి.",
+    "english": "Some a dependable partner teach us the joy of sharing.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0047",
+    "category": "love",
+    "telugu": "కాలం మారినా, నమ్మకమైన తోడు ఇచ్చిన పంచుకోవడంలోని ఆనందాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the joy of sharing from a dependable partner stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

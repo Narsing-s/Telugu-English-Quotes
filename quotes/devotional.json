@@ -401,5 +401,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0032",
+    "category": "devotional",
+    "telugu": "కాలం మారినా, దైవంపై నమ్మకం ఇచ్చిన కష్టాలను ఎదుర్కొనే ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, courage to face hardship from faith in God stays with us.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0033",
+    "category": "devotional",
+    "telugu": "ప్రతి దైవంపై నమ్మకం వెనుక కష్టాలను ఎదుర్కొనే ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every faith in God, there is courage to face hardship waiting to be understood.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -583,5 +583,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0046",
+    "category": "memories",
+    "telugu": "కొన్ని మరిచిన నవ్వులు మనకు ఎదగడానికి ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some forgotten smiles teach us courage to grow.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0047",
+    "category": "memories",
+    "telugu": "కాలం మారినా, మరిచిన నవ్వులు ఇచ్చిన ఎదగడానికి ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, courage to grow from forgotten smiles stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0048",
+    "category": "memories",
+    "telugu": "ప్రతి మరిచిన నవ్వులు వెనుక ఎదగడానికి ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every forgotten smiles, there is courage to grow waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

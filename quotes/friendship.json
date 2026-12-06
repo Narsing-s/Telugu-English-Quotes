@@ -583,5 +583,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0046",
+    "category": "friendship",
+    "telugu": "కొన్ని దూరంలో ఉన్న స్నేహితుడు మనకు క్షమించే మనసును నేర్పిస్తాయి.",
+    "english": "Some a distant friend teach us a forgiving heart.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0047",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, దూరంలో ఉన్న స్నేహితుడు ఇచ్చిన క్షమించే మనసును మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, a forgiving heart from a distant friend stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0048",
+    "category": "friendship",
+    "telugu": "ప్రతి దూరంలో ఉన్న స్నేహితుడు వెనుక క్షమించే మనసును దాగి ఉంటుంది.",
+    "english": "Behind every a distant friend, there is a forgiving heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

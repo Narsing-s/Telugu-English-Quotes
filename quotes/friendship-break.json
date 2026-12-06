@@ -644,5 +644,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0050",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, చెప్పని బాధ ఇచ్చిన మన విలువను గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, recognizing our worth from unspoken hurt stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0051",
+    "category": "friendship-break",
+    "telugu": "ప్రతి చెప్పని బాధ వెనుక మన విలువను గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every unspoken hurt, there is recognizing our worth waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0052",
+    "category": "friendship-break",
+    "telugu": "కొన్ని విడిపోయిన దారులు మనకు విడిచిపెట్టే ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some separate paths teach us the courage to let go.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

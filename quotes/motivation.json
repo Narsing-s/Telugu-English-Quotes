@@ -401,5 +401,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0032",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, చిన్న ప్రయత్నం ఇచ్చిన మన సామర్థ్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, our potential from a small effort stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0033",
+    "category": "motivation",
+    "telugu": "ప్రతి చిన్న ప్రయత్నం వెనుక మన సామర్థ్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a small effort, there is our potential waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
