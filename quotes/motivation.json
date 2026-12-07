@@ -427,5 +427,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0034",
+    "category": "motivation",
+    "telugu": "కొన్ని ప్రతి ఉదయం మనకు మనలోని బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some every morning teach us the strength within us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0035",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, ప్రతి ఉదయం ఇచ్చిన మనలోని బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the strength within us from every morning stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

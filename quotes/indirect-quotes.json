@@ -427,5 +427,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0034",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని ఒక చిన్న మౌనం మనకు నిజాన్ని బయటకు తెస్తుంది నేర్పిస్తాయి.",
+    "english": "Some a brief silence teach us brings the truth out.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0035",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, ఒక చిన్న మౌనం ఇచ్చిన నిజాన్ని బయటకు తెస్తుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, brings the truth out from a brief silence stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

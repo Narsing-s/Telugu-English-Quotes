@@ -427,5 +427,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0034",
+    "category": "heartbreak",
+    "telugu": "కొన్ని చెప్పని కన్నీళ్లు మనకు మనశ్శాంతిని ఎంచుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some unspoken tears teach us choosing peace.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0035",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, చెప్పని కన్నీళ్లు ఇచ్చిన మనశ్శాంతిని ఎంచుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, choosing peace from unspoken tears stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

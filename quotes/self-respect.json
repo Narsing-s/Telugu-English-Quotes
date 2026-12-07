@@ -427,5 +427,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0034",
+    "category": "self-respect",
+    "telugu": "కొన్ని మన హద్దులు మనకు మనసుకు నిజాయితీగా ఉండడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our boundaries teach us being honest with ourselves.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0035",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన హద్దులు ఇచ్చిన మనసుకు నిజాయితీగా ఉండడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, being honest with ourselves from our boundaries stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -427,5 +427,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0034",
+    "category": "attitude",
+    "telugu": "కొన్ని మన మౌనం మనకు ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some our silence teach us courage.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0035",
+    "category": "attitude",
+    "telugu": "కాలం మారినా, మన మౌనం ఇచ్చిన ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, courage from our silence stays with us.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

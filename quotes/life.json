@@ -427,5 +427,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0034",
+    "category": "life",
+    "telugu": "కొన్ని ప్రతి మలుపు మనకు అనుభవం ఇచ్చే జ్ఞానాన్ని నేర్పిస్తాయి.",
+    "english": "Some every turn teach us wisdom from experience.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0035",
+    "category": "life",
+    "telugu": "కాలం మారినా, ప్రతి మలుపు ఇచ్చిన అనుభవం ఇచ్చే జ్ఞానాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, wisdom from experience from every turn stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

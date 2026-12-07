@@ -683,5 +683,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0053",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, విడిపోయిన దారులు ఇచ్చిన విడిచిపెట్టే ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the courage to let go from separate paths stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0054",
+    "category": "friendship-break",
+    "telugu": "ప్రతి విడిపోయిన దారులు వెనుక విడిచిపెట్టే ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every separate paths, there is the courage to let go waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0055",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మారిన ప్రాధాన్యతలు మనకు నిజమైన బంధాన్ని గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some changed priorities teach us recognizing genuine bonds.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

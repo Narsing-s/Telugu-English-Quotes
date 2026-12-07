@@ -427,5 +427,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0034",
+    "category": "family",
+    "telugu": "కొన్ని తల్లిదండ్రుల ఆశీర్వాదం మనకు పంచుకోవడంలోని ఆనందాన్ని నేర్పిస్తాయి.",
+    "english": "Some parents' blessings teach us the joy of sharing.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0035",
+    "category": "family",
+    "telugu": "కాలం మారినా, తల్లిదండ్రుల ఆశీర్వాదం ఇచ్చిన పంచుకోవడంలోని ఆనందాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the joy of sharing from parents' blessings stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

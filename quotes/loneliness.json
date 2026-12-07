@@ -427,5 +427,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0034",
+    "category": "loneliness",
+    "telugu": "కొన్ని నిశ్శబ్ద గది మనకు మనసును వినడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a silent room teach us listening to ourselves.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0035",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, నిశ్శబ్ద గది ఇచ్చిన మనసును వినడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, listening to ourselves from a silent room stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

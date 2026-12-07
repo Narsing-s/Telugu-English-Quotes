@@ -427,5 +427,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0034",
+    "category": "devotional",
+    "telugu": "కొన్ని ప్రతి ప్రార్థన మనకు అంతరంగ బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some every prayer teach us inner strength.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0035",
+    "category": "devotional",
+    "telugu": "కాలం మారినా, ప్రతి ప్రార్థన ఇచ్చిన అంతరంగ బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, inner strength from every prayer stays with us.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -609,5 +609,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0048",
+    "category": "love",
+    "telugu": "ప్రతి నమ్మకమైన తోడు వెనుక పంచుకోవడంలోని ఆనందాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a dependable partner, there is the joy of sharing waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0049",
+    "category": "love",
+    "telugu": "కొన్ని మనస్ఫూర్తి నవ్వు మనకు నమ్మకానికి బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some a heartfelt smile teach us the strength of trust.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0050",
+    "category": "love",
+    "telugu": "కాలం మారినా, మనస్ఫూర్తి నవ్వు ఇచ్చిన నమ్మకానికి బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the strength of trust from a heartfelt smile stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
