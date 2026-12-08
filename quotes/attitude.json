@@ -453,5 +453,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0036",
+    "category": "attitude",
+    "telugu": "ప్రతి మన మౌనం వెనుక ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our silence, there is courage waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0037",
+    "category": "attitude",
+    "telugu": "కొన్ని మన నిర్ణయం మనకు అనవసరమైన మాటలను వదిలేయడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our decision teach us letting go of needless words.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

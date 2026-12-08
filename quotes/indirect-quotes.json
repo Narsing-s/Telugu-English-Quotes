@@ -453,5 +453,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0036",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి ఒక చిన్న మౌనం వెనుక నిజాన్ని బయటకు తెస్తుంది దాగి ఉంటుంది.",
+    "english": "Behind every a brief silence, there is brings the truth out waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0037",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని కాలం ఇచ్చే సమాధానం మనకు ఆలోచింపజేస్తుంది నేర్పిస్తాయి.",
+    "english": "Some time's answer teach us makes us think.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

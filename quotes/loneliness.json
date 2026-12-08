@@ -453,5 +453,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0036",
+    "category": "loneliness",
+    "telugu": "ప్రతి నిశ్శబ్ద గది వెనుక మనసును వినడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a silent room, there is listening to ourselves waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0037",
+    "category": "loneliness",
+    "telugu": "కొన్ని చెప్పని భావాలు మనకు మన భావాలను అంగీకరించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some unspoken feelings teach us accepting our feelings.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

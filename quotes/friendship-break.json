@@ -722,5 +722,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0056",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మారిన ప్రాధాన్యతలు ఇచ్చిన నిజమైన బంధాన్ని గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, recognizing genuine bonds from changed priorities stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0057",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మారిన ప్రాధాన్యతలు వెనుక నిజమైన బంధాన్ని గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every changed priorities, there is recognizing genuine bonds waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0058",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మిగిలిన జ్ఞాపకాలు మనకు హద్దులు పెట్టుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some memories left behind teach us setting boundaries.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -453,5 +453,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0036",
+    "category": "life",
+    "telugu": "ప్రతి ప్రతి మలుపు వెనుక అనుభవం ఇచ్చే జ్ఞానాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every every turn, there is wisdom from experience waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0037",
+    "category": "life",
+    "telugu": "కొన్ని చిన్న అనుభవం మనకు ఆశను నిలుపుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a small experience teach us keeping hope alive.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -453,5 +453,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0036",
+    "category": "motivation",
+    "telugu": "ప్రతి ప్రతి ఉదయం వెనుక మనలోని బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every every morning, there is the strength within us waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0037",
+    "category": "motivation",
+    "telugu": "కొన్ని క్రమశిక్షణ మనకు కలలను నిజం చేసే మార్గాన్ని నేర్పిస్తాయి.",
+    "english": "Some discipline teach us the way to make dreams real.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
