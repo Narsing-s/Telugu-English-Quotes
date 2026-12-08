@@ -1,0 +1,24 @@
+name: Validate quote app
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check JavaScript syntax
+        run: |
+          node --check app.js
+          node --check advanced.js
+          node --check tests/validate-quotes.mjs
+      - name: Validate quote data and app assets
+        run: node tests/validate-quotes.mjs
