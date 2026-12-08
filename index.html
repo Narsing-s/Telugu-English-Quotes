@@ -30,6 +30,60 @@
 <section class="quote-layout"><article class="quote-card" id="quoteCard" aria-live="polite"><div class="quote-card-top"><span class="quote-category" id="quoteCategory">FRIENDSHIP</span><span class="quote-index" id="quoteIndex">01 / 01</span></div><div class="quote-watermark">“</div><p class="quote-telugu" id="quoteTelugu">మనసుకు నచ్చిన మాటలు…</p><div class="quote-divider"></div><p class="quote-english" id="quoteEnglish">Words that feel close to the heart.</p><details class="translit-details" id="translitDetails"><summary><span>↳</span> Read in English letters</summary><p id="quoteTranslit"></p></details><div class="quote-tags" id="quoteTags"></div><div class="quote-controls"><button class="control-btn" id="prevBtn" aria-label="Previous quote">← <span>Previous</span></button><div class="center-controls"><button class="round-btn" id="speakBtn" aria-label="Read quote aloud" title="Listen">◖))</button><button class="round-btn" id="autoBtn" aria-label="Pause auto play" title="Pause auto play">Ⅱ</button><button class="round-btn" id="favoriteBtn" aria-label="Add to favourites" title="Favourite">♡</button></div><button class="control-btn" id="nextBtn"><span>Next</span> →</button></div></article>
 <aside class="side-panel"><div class="side-card collection-card"><span class="side-icon">✧</span><p class="eyebrow">A MOMENT TO KEEP</p><h3>Words worth<br><em>coming back to.</em></h3><p>Save the lines that speak for you. Your personal collection stays right here on this device.</p><button class="side-link" id="showFavorites">Explore favourites <span>↗</span></button></div><div class="side-card mini-stats"><div><span class="mini-icon">♡</span><div><strong id="favoriteCount">0</strong><small>SAVED QUOTES</small></div></div><div><span class="mini-icon">◷</span><div><strong id="viewedCount">0</strong><small>READ SO FAR</small></div></div></div></aside></section>
 <section class="studio-banner"><div class="studio-art"><span>“</span><b>మాటలే<br>మధురం.</b><i>✦</i></div><div class="studio-copy"><p class="eyebrow">YOUR WORDS. YOUR AESTHETIC.</p><h2>Make it a moment.<br><em>Share the feeling.</em></h2><p>Turn any quote into a beautiful story-ready image. Choose a mood, create your design and share it with the world.</p><button class="primary-btn" id="openStudio">Open Quote Studio <span>↗</span></button></div></section>
+
+<section class="advanced-hub" id="advancedHub">
+  <div class="hub-heading"><div><p class="eyebrow">A MORE PERSONAL EXPERIENCE</p><h2>Your space, your feelings</h2><p>Offline-first tools for creating, reflecting and keeping words close.</p></div><span class="hub-mark">✦</span></div>
+  <div class="hub-grid">
+    <article class="hub-card ai-card">
+      <p class="eyebrow">SMART QUOTE ASSISTANT · FREE</p><h3>Turn a feeling into words.</h3>
+      <p class="hub-note">Works offline using your quote library and built-in Telugu-English templates. No AI account or API key required.</p>
+      <label for="smartMood">How are you feeling?</label>
+      <select id="smartMood"><option value="hopeful">Hopeful</option><option value="happy">Happy</option><option value="friendship">Thinking about a friend</option><option value="love">In love</option><option value="sad">A little sad</option><option value="lonely">Lonely</option><option value="motivated">Need motivation</option><option value="peaceful">Peaceful</option></select>
+      <label for="smartPrompt">Add a few words (optional)</label><textarea id="smartPrompt" rows="2" maxlength="180" placeholder="What is on your mind?"></textarea>
+      <button class="primary-btn" id="generateSmartQuote">Find my words ✦</button>
+      <div class="smart-result" id="smartResult" aria-live="polite"><p>Choose a feeling to discover a quote that fits.</p></div>
+      <div class="hub-actions"><button class="outline-btn" id="saveSmartQuote">♡ Save this quote</button><button class="outline-btn" id="shareSmartQuote">↗ Share</button></div>
+    </article>
+    <article class="hub-card">
+      <p class="eyebrow">MOOD JOURNAL</p><h3>A moment for yourself.</h3>
+      <label for="journalMood">Today's mood</label><select id="journalMood"><option>Happy</option><option>Calm</option><option>Hopeful</option><option>Grateful</option><option>Emotional</option><option>Sad</option><option>Lonely</option><option>Motivated</option></select>
+      <label for="journalNote">Write a private note</label><textarea id="journalNote" rows="3" maxlength="600" placeholder="A thought you want to remember…"></textarea>
+      <button class="primary-btn" id="saveJournal">Save private entry</button>
+      <div class="journal-summary" id="journalSummary">Your journal stays on this device.</div>
+    </article>
+    <article class="hub-card">
+      <p class="eyebrow">YOUR PROFILE</p><h3>Make this space yours.</h3>
+      <label for="profileName">Display name</label><input id="profileName" maxlength="32" placeholder="Your name">
+      <button class="primary-btn" id="saveProfile">Save profile</button>
+      <div class="profile-summary" id="profileSummary">A personal space, saved on this device.</div>
+      <div class="hub-divider"></div>
+      <p class="eyebrow">YOUR COLLECTIONS</p>
+      <label for="folderName">New collection name</label><input id="folderName" maxlength="32" placeholder="e.g. Best memories">
+      <button class="outline-btn" id="createFolder">＋ Create collection</button>
+      <div id="folderList" class="folder-list"></div>
+    </article>
+    <article class="hub-card">
+      <p class="eyebrow">COMMUNITY CONTRIBUTIONS</p><h3>Your words deserve a place.</h3>
+      <p class="hub-note">Create a quote draft and export it to share with the project. Submissions remain private on this device until you choose to share them.</p>
+      <label for="submitTelugu">Telugu quote</label><textarea id="submitTelugu" rows="2" maxlength="300" placeholder="మీ తెలుగు మాటలు…"></textarea>
+      <label for="submitEnglish">English meaning</label><textarea id="submitEnglish" rows="2" maxlength="300" placeholder="Your English translation…"></textarea>
+      <label for="submitCategory">Category</label><select id="submitCategory"><option value="friendship">Friendship</option><option value="memories">Memories</option><option value="love">Love</option><option value="life">Life</option><option value="motivation">Motivation</option><option value="family">Family</option><option value="devotional">Devotional</option></select>
+      <button class="primary-btn" id="saveSubmission">Save quote draft</button><button class="outline-btn" id="exportSubmissions">Export my drafts ↓</button>
+      <div id="submissionSummary" class="journal-summary">No drafts saved yet.</div>
+    </article>
+    <article class="hub-card">
+      <p class="eyebrow">DAILY REMINDERS</p><h3>Make space for a good thought.</h3>
+      <p class="hub-note">Enable browser notifications for a reminder when you open the app. Background scheduled notifications require a push service and are not enabled in this free, serverless version.</p>
+      <button class="primary-btn" id="enableReminder">Enable a daily reminder</button><div id="reminderStatus" class="journal-summary">Notifications are optional.</div>
+    </article>
+    <article class="hub-card">
+      <p class="eyebrow">PRIVACY & BACKUP</p><h3>Your data belongs to you.</h3>
+      <p class="hub-note">Export your journal, profile, collections and quote drafts as a backup. Import a backup on another device to restore them.</p>
+      <div class="hub-actions"><button class="primary-btn" id="exportBackup">Export backup ↓</button><button class="outline-btn" id="importBackup">Import backup ↑</button><input id="backupFile" type="file" accept="application/json,.json" hidden></div>
+      <p class="hub-note">Local data is stored in this browser. Cross-device cloud sync and public community publishing are not enabled without a backend.</p>
+    </article>
+  </div>
+</section>
 <section class="bottom-tools"><div><p class="eyebrow">YOUR LITTLE CORNER</p><h2>Keep the good words close.</h2></div><div class="tool-buttons"><button class="outline-btn" id="historyBtn">◷ Reading history</button><button class="outline-btn" id="randomBottom">✦ Random quote</button></div></section>
 </main>
 <footer><div class="footer-brand"><span class="brand-mark">మ</span><span><strong>మనసులోని మాటలు</strong><small>తెలుగు · ENGLISH · EMOTIONS</small></span></div><p>Made with feeling, for every feeling.</p><a href="https://github.com/Narsing-s/Telugu-English-Quotes" target="_blank" rel="noreferrer">Open source on GitHub ↗</a></footer>
