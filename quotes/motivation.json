@@ -479,5 +479,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0038",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, క్రమశిక్షణ ఇచ్చిన కలలను నిజం చేసే మార్గాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the way to make dreams real from discipline stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0039",
+    "category": "motivation",
+    "telugu": "ప్రతి క్రమశిక్షణ వెనుక కలలను నిజం చేసే మార్గాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every discipline, there is the way to make dreams real waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

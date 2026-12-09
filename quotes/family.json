@@ -479,5 +479,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0038",
+    "category": "family",
+    "telugu": "కాలం మారినా, ఇంటి చిరునవ్వులు ఇచ్చిన ఆప్యాయతను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, affection from smiles at home stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0039",
+    "category": "family",
+    "telugu": "ప్రతి ఇంటి చిరునవ్వులు వెనుక ఆప్యాయతను దాగి ఉంటుంది.",
+    "english": "Behind every smiles at home, there is affection waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

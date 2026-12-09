@@ -479,5 +479,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0038",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, కాలం ఇచ్చే సమాధానం ఇచ్చిన ఆలోచింపజేస్తుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, makes us think from time's answer stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0039",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి కాలం ఇచ్చే సమాధానం వెనుక ఆలోచింపజేస్తుంది దాగి ఉంటుంది.",
+    "english": "Behind every time's answer, there is makes us think waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -479,5 +479,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0038",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన విలువ ఇచ్చిన మన కోసం నిలబడడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, standing up for ourselves from our worth stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0039",
+    "category": "self-respect",
+    "telugu": "ప్రతి మన విలువ వెనుక మన కోసం నిలబడడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our worth, there is standing up for ourselves waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -479,5 +479,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0038",
+    "category": "life",
+    "telugu": "కాలం మారినా, చిన్న అనుభవం ఇచ్చిన ఆశను నిలుపుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, keeping hope alive from a small experience stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0039",
+    "category": "life",
+    "telugu": "ప్రతి చిన్న అనుభవం వెనుక ఆశను నిలుపుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a small experience, there is keeping hope alive waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

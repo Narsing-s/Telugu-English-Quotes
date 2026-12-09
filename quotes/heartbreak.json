@@ -479,5 +479,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0038",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, దూరమైన ప్రేమ ఇచ్చిన కొత్త ఆశను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, new hope from love that drifted away stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0039",
+    "category": "heartbreak",
+    "telugu": "ప్రతి దూరమైన ప్రేమ వెనుక కొత్త ఆశను దాగి ఉంటుంది.",
+    "english": "Behind every love that drifted away, there is new hope waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

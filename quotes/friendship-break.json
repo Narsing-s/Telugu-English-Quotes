@@ -761,5 +761,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0059",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మిగిలిన జ్ఞాపకాలు ఇచ్చిన హద్దులు పెట్టుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, setting boundaries from memories left behind stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0060",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మిగిలిన జ్ఞాపకాలు వెనుక హద్దులు పెట్టుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every memories left behind, there is setting boundaries waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0061",
+    "category": "friendship-break",
+    "telugu": "కొన్ని ముగిసిన స్నేహం మనకు గతం నుంచి నేర్చుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some an ended friendship teach us learning from the past.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
