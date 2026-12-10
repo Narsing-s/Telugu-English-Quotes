@@ -505,5 +505,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0040",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని మారిన ప్రవర్తన మనకు సమాధానం చెప్పగలదు నేర్పిస్తాయి.",
+    "english": "Some changed behavior teach us can speak for itself.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0041",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, మారిన ప్రవర్తన ఇచ్చిన సమాధానం చెప్పగలదు మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, can speak for itself from changed behavior stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

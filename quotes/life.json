@@ -505,5 +505,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0040",
+    "category": "life",
+    "telugu": "కొన్ని కష్టమైన రోజు మనకు మళ్లీ ప్రయత్నించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a difficult day teach us trying again.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0041",
+    "category": "life",
+    "telugu": "కాలం మారినా, కష్టమైన రోజు ఇచ్చిన మళ్లీ ప్రయత్నించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, trying again from a difficult day stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

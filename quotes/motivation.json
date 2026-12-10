@@ -505,5 +505,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0040",
+    "category": "motivation",
+    "telugu": "కొన్ని పట్టుదల మనకు విజయానికి పునాదిని నేర్పిస్తాయి.",
+    "english": "Some determination teach us the foundation of success.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0041",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, పట్టుదల ఇచ్చిన విజయానికి పునాదిని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the foundation of success from determination stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -505,5 +505,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0040",
+    "category": "attitude",
+    "telugu": "కొన్ని స్పష్టమైన ఆలోచన మనకు హద్దులను కాపాడుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some clear thinking teach us protecting boundaries.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0041",
+    "category": "attitude",
+    "telugu": "కాలం మారినా, స్పష్టమైన ఆలోచన ఇచ్చిన హద్దులను కాపాడుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, protecting boundaries from clear thinking stays with us.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

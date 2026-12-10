@@ -505,5 +505,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0040",
+    "category": "loneliness",
+    "telugu": "కొన్ని ఎదురుచూపు మనకు మనసుకు ఓదార్పును నేర్పిస్తాయి.",
+    "english": "Some waiting teach us comfort to the heart.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0041",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, ఎదురుచూపు ఇచ్చిన మనసుకు ఓదార్పును మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, comfort to the heart from waiting stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

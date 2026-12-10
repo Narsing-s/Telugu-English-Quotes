@@ -505,5 +505,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0040",
+    "category": "devotional",
+    "telugu": "కొన్ని దేవుని ఆశీర్వాదం మనకు ఆశను నిలిపే శక్తిని నేర్పిస్తాయి.",
+    "english": "Some God's blessings teach us strength to keep hope.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0041",
+    "category": "devotional",
+    "telugu": "కాలం మారినా, దేవుని ఆశీర్వాదం ఇచ్చిన ఆశను నిలిపే శక్తిని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, strength to keep hope from God's blessings stays with us.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

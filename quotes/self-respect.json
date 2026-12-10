@@ -505,5 +505,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0040",
+    "category": "self-respect",
+    "telugu": "కొన్ని మన నిర్ణయాలు మనకు మన విలువను కాపాడుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our choices teach us protecting our worth.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0041",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన నిర్ణయాలు ఇచ్చిన మన విలువను కాపాడుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, protecting our worth from our choices stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

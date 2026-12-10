@@ -505,5 +505,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0040",
+    "category": "family",
+    "telugu": "కొన్ని కలిసి భోజనం మనకు కలిసి ఉండే బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some a meal together teach us the strength of togetherness.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0041",
+    "category": "family",
+    "telugu": "కాలం మారినా, కలిసి భోజనం ఇచ్చిన కలిసి ఉండే బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the strength of togetherness from a meal together stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
