@@ -531,5 +531,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0042",
+    "category": "motivation",
+    "telugu": "ప్రతి పట్టుదల వెనుక విజయానికి పునాదిని దాగి ఉంటుంది.",
+    "english": "Behind every determination, there is the foundation of success waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0043",
+    "category": "motivation",
+    "telugu": "కొన్ని ఒక చిన్న అడుగు మనకు ప్రయత్నం విలువను నేర్పిస్తాయి.",
+    "english": "Some one small step teach us the value of effort.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

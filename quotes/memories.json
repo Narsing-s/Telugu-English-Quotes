@@ -778,5 +778,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0061",
+    "category": "memories",
+    "telugu": "కొన్ని చిన్ననాటి జ్ఞాపకాలు మనకు ఒక కొత్త పాఠాన్ని నేర్పిస్తాయి.",
+    "english": "Some childhood memories teach us a new lesson.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0062",
+    "category": "memories",
+    "telugu": "కాలం మారినా, చిన్ననాటి జ్ఞాపకాలు ఇచ్చిన ఒక కొత్త పాఠాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, a new lesson from childhood memories stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0063",
+    "category": "memories",
+    "telugu": "ప్రతి చిన్ననాటి జ్ఞాపకాలు వెనుక ఒక కొత్త పాఠాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every childhood memories, there is a new lesson waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -531,5 +531,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0042",
+    "category": "life",
+    "telugu": "ప్రతి కష్టమైన రోజు వెనుక మళ్లీ ప్రయత్నించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a difficult day, there is trying again waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0043",
+    "category": "life",
+    "telugu": "కొన్ని కొత్త ఆరంభం మనకు మన బలాన్ని గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a new beginning teach us recognizing our strength.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -778,5 +778,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0061",
+    "category": "friendship",
+    "telugu": "కొన్ని నిజమైన స్నేహం మనకు మనసుకు ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some true friendship teach us courage to the heart.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0062",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, నిజమైన స్నేహం ఇచ్చిన మనసుకు ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, courage to the heart from true friendship stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0063",
+    "category": "friendship",
+    "telugu": "ప్రతి నిజమైన స్నేహం వెనుక మనసుకు ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every true friendship, there is courage to the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

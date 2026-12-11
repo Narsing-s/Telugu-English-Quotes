@@ -531,5 +531,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0042",
+    "category": "heartbreak",
+    "telugu": "ప్రతి మిగిలిన బాధ వెనుక మన విలువను గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every pain that remains, there is recognizing our worth waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0043",
+    "category": "heartbreak",
+    "telugu": "కొన్ని నెరవేరని ఆశ మనకు మనలోని ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some an unfulfilled hope teach us inner courage.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

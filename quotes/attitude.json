@@ -531,5 +531,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0042",
+    "category": "attitude",
+    "telugu": "ప్రతి స్పష్టమైన ఆలోచన వెనుక హద్దులను కాపాడుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every clear thinking, there is protecting boundaries waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0043",
+    "category": "attitude",
+    "telugu": "కొన్ని స్వతంత్రంగా నిలబడటం మనకు స్వతంత్రతను నేర్పిస్తాయి.",
+    "english": "Some standing independently teach us independence.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

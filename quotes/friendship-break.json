@@ -839,5 +839,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0065",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మారిపోయిన మాటలు ఇచ్చిన మనసును బలపరచడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, strengthening the heart from changed words stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0066",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మారిపోయిన మాటలు వెనుక మనసును బలపరచడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every changed words, there is strengthening the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0067",
+    "category": "friendship-break",
+    "telugu": "కొన్ని దూరమైన మిత్రుడు మనకు క్షమించి ముందుకు సాగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a distant friend teach us forgiving and moving on.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -765,5 +765,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0060",
+    "category": "love",
+    "telugu": "ప్రతి గౌరవంతో కూడిన బంధం వెనుక మనసుకు ప్రశాంతతను దాగి ఉంటుంది.",
+    "english": "Behind every a respectful bond, there is peace to the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0061",
+    "category": "love",
+    "telugu": "కొన్ని నిజమైన ప్రేమ మనకు గౌరవం ప్రాముఖ్యతను నేర్పిస్తాయి.",
+    "english": "Some true love teach us the importance of respect.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0062",
+    "category": "love",
+    "telugu": "కాలం మారినా, నిజమైన ప్రేమ ఇచ్చిన గౌరవం ప్రాముఖ్యతను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the importance of respect from true love stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

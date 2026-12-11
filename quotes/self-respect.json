@@ -531,5 +531,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0042",
+    "category": "self-respect",
+    "telugu": "ప్రతి మన నిర్ణయాలు వెనుక మన విలువను కాపాడుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our choices, there is protecting our worth waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0043",
+    "category": "self-respect",
+    "telugu": "కొన్ని మనశ్శాంతి మనకు ధైర్యంగా ముందుకు సాగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some peace of mind teach us moving forward confidently.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

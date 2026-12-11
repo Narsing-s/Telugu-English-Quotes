@@ -531,5 +531,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0042",
+    "category": "family",
+    "telugu": "ప్రతి కలిసి భోజనం వెనుక కలిసి ఉండే బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a meal together, there is the strength of togetherness waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0043",
+    "category": "family",
+    "telugu": "కొన్ని కుటుంబ సభ్యుల తోడు మనకు బంధాల గొప్పతనాన్ని నేర్పిస్తాయి.",
+    "english": "Some support from family teach us the beauty of family bonds.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

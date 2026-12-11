@@ -531,5 +531,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0042",
+    "category": "loneliness",
+    "telugu": "ప్రతి ఎదురుచూపు వెనుక మనసుకు ఓదార్పును దాగి ఉంటుంది.",
+    "english": "Behind every waiting, there is comfort to the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0043",
+    "category": "loneliness",
+    "telugu": "కొన్ని ఖాళీ సమయం మనకు ఆశను నిలుపుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some empty time teach us keeping hope alive.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
