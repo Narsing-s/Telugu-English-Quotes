@@ -10,6 +10,7 @@ A Telugu-first bilingual inspiration and expression app for Android and the web.
 - Favourites, reading history, copy, native share and Telugu speech synthesis.
 - Quote Studio exports 1080 × 1350 PNG artwork with selectable palettes and language layouts.
 - **Smart Quote Assistant:** free, offline quote matching based on mood and keywords. It uses the existing quote library and does not call a hosted AI model or require an API key.
+- **Emotion & Language Lab:** bilingual emotion-to-quote matching, optional browser speech recognition (Telugu/English), Telugu speech playback, starter vocabulary flashcards, regional expression examples and a printable favourites quote book. These tools work without an AI API or paid service.
 - **Mood Journal:** private notes stored in the current browser.
 - **Personal profile and collections:** local display name and quote folders.
 - **Community quote drafts:** create and export your own Telugu-English quote submissions. Drafts are private until you share them.

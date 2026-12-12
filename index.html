@@ -84,6 +84,43 @@
     </article>
   </div>
 </section>
+
+<section class="emotion-lab" id="emotionLab">
+  <div class="hub-heading"><div><p class="eyebrow">THE TELUGU-ENGLISH EXPERIENCE</p><h2>Emotion & Language Lab</h2><p>Discover words, learn naturally and keep your favourite thoughts.</p></div><span class="hub-mark">✧</span></div>
+  <div class="lab-grid">
+    <article class="lab-card lab-feature">
+      <p class="eyebrow">EMOTION INTELLIGENCE · OFFLINE</p><h3>Tell us what is on your mind.</h3>
+      <p class="hub-note">Write in Telugu or English. The app matches your words with relevant quotes from its local library. Your text stays in this browser.</p>
+      <textarea id="emotionInput" rows="3" maxlength="240" placeholder="I miss someone, but I cannot tell them… / నా మనసులో ఉన్నది…"></textarea>
+      <div class="lab-controls"><select id="voiceLanguage" aria-label="Voice input language"><option value="te-IN">Telugu voice</option><option value="en-IN">English voice</option></select><button class="outline-btn" id="voiceStart">🎙 Speak</button><button class="primary-btn" id="emotionFind">Find my words ✦</button></div>
+      <div class="lab-result" id="emotionResult" aria-live="polite"><p>One honest sentence is enough to begin.</p></div>
+      <div class="lab-controls"><button class="outline-btn" id="emotionSave" disabled>♡ Save quote</button><button class="outline-btn" id="emotionShare" disabled>↗ Share quote</button></div>
+    </article>
+    <article class="lab-card">
+      <p class="eyebrow">WORD OF THE DAY</p><h3>Grow your Telugu vocabulary.</h3>
+      <div class="lesson-card"><strong id="lessonTe" lang="te">ఆనందం</strong><span id="lessonRoman">aanandam</span><p id="lessonMeaning">Tap reveal meaning to learn this word.</p></div>
+      <div class="lab-controls"><button class="outline-btn" id="lessonSpeak">🔊 Listen</button><button class="outline-btn" id="lessonReveal">Reveal meaning</button><button class="primary-btn" id="lessonNext">Next word →</button></div>
+      <p class="hub-note">A small offline starter vocabulary. Pronunciation depends on the speech voices installed on your device.</p>
+    </article>
+    <article class="lab-card">
+      <p class="eyebrow">REGIONAL EXPRESSION EXPLORER</p><h3>Telugu has many beautiful voices.</h3>
+      <label for="dialectSelect">Explore examples</label>
+      <select id="dialectSelect"><option value="common">Common Telugu</option><option value="andhra">Andhra examples</option><option value="telangana">Telangana examples</option><option value="rayalaseema">Rayalaseema examples</option></select>
+      <div id="dialectList" class="dialect-list"></div>
+      <p class="hub-note">Illustrative phrases, not a definitive dialect dictionary. Expressions vary across districts and speakers.</p>
+    </article>
+    <article class="lab-card">
+      <p class="eyebrow">YOUR DAILY MOMENT</p><h3>A thought for today.</h3>
+      <div class="lesson-card daily-lab-card"><small id="labDailyDate">TODAY</small><strong id="labDailyTe" lang="te">ఈ రోజు ఒక మంచి మాటతో మొదలుపెట్టండి.</strong><p id="labDailyEn">Let a good thought be the beginning of your day.</p></div>
+      <div class="lab-controls"><button class="outline-btn" id="labDailyListen">🔊 Listen in Telugu</button><button class="primary-btn" id="labDailyShare">↗ Share today's quote</button></div>
+      <div class="hub-divider"></div>
+      <p class="eyebrow">PERSONAL QUOTE BOOK</p><p class="hub-note">Turn your saved favourites into a printable book. Choose “Save as PDF” in your browser's print dialog.</p>
+      <button class="primary-btn" id="quoteBookExport">Create my quote book ↓</button>
+    </article>
+  </div>
+  <p class="lab-status" id="labStatus" role="status" aria-live="polite">Offline-first tools are ready. Voice input requires browser microphone permission.</p>
+</section>
+
 <section class="bottom-tools"><div><p class="eyebrow">YOUR LITTLE CORNER</p><h2>Keep the good words close.</h2></div><div class="tool-buttons"><button class="outline-btn" id="historyBtn">◷ Reading history</button><button class="outline-btn" id="randomBottom">✦ Random quote</button></div></section>
 </main>
 <footer><div class="footer-brand"><span class="brand-mark">మ</span><span><strong>మనసులోని మాటలు</strong><small>తెలుగు · ENGLISH · EMOTIONS</small></span></div><p>Made with feeling, for every feeling.</p><a href="https://github.com/Narsing-s/Telugu-English-Quotes" target="_blank" rel="noreferrer">Open source on GitHub ↗</a></footer>
@@ -92,4 +129,5 @@
 <dialog class="modal list-modal" id="listModal"><div class="modal-head"><div><p class="eyebrow">YOUR PERSONAL COLLECTION</p><h2 id="listModalTitle">Favourites</h2></div><button class="icon-btn close-modal" data-close="listModal" aria-label="Close">×</button></div><div class="saved-list" id="savedList"></div></dialog>
 <script src="app.js" defer></script>
 <script src="advanced.js" defer></script>
+<script src="emotion-lab.js" defer></script>
 </body></html>

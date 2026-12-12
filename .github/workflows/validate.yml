@@ -19,6 +19,7 @@ jobs:
         run: |
           node --check app.js
           node --check advanced.js
+          node --check emotion-lab.js
           node --check tests/validate-quotes.mjs
       - name: Validate quote data and app assets
         run: node tests/validate-quotes.mjs
