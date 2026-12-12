@@ -557,5 +557,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0044",
+    "category": "family",
+    "telugu": "కాలం మారినా, కుటుంబ సభ్యుల తోడు ఇచ్చిన బంధాల గొప్పతనాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the beauty of family bonds from support from family stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0045",
+    "category": "family",
+    "telugu": "ప్రతి కుటుంబ సభ్యుల తోడు వెనుక బంధాల గొప్పతనాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every support from family, there is the beauty of family bonds waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

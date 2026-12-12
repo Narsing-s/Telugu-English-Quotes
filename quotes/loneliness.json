@@ -557,5 +557,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0044",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, ఖాళీ సమయం ఇచ్చిన ఆశను నిలుపుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, keeping hope alive from empty time stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0045",
+    "category": "loneliness",
+    "telugu": "ప్రతి ఖాళీ సమయం వెనుక ఆశను నిలుపుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every empty time, there is keeping hope alive waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

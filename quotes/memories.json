@@ -817,5 +817,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0064",
+    "category": "memories",
+    "telugu": "కొన్ని పాత రోజులు మనకు మనలోని నిజాన్ని నేర్పిస్తాయి.",
+    "english": "Some old days teach us the truth within us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0065",
+    "category": "memories",
+    "telugu": "కాలం మారినా, పాత రోజులు ఇచ్చిన మనలోని నిజాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the truth within us from old days stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0066",
+    "category": "memories",
+    "telugu": "ప్రతి పాత రోజులు వెనుక మనలోని నిజాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every old days, there is the truth within us waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

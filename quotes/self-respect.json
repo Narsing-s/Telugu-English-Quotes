@@ -557,5 +557,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0044",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మనశ్శాంతి ఇచ్చిన ధైర్యంగా ముందుకు సాగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, moving forward confidently from peace of mind stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0045",
+    "category": "self-respect",
+    "telugu": "ప్రతి మనశ్శాంతి వెనుక ధైర్యంగా ముందుకు సాగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every peace of mind, there is moving forward confidently waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -557,5 +557,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0044",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, చెప్పని నిజం ఇచ్చిన నిశ్శబ్దంగా గుర్తు చేస్తుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, quietly reminds us from an unspoken truth stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0045",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి చెప్పని నిజం వెనుక నిశ్శబ్దంగా గుర్తు చేస్తుంది దాగి ఉంటుంది.",
+    "english": "Behind every an unspoken truth, there is quietly reminds us waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

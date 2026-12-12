@@ -557,5 +557,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0044",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, ఒక చిన్న అడుగు ఇచ్చిన ప్రయత్నం విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of effort from one small step stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0045",
+    "category": "motivation",
+    "telugu": "ప్రతి ఒక చిన్న అడుగు వెనుక ప్రయత్నం విలువను దాగి ఉంటుంది.",
+    "english": "Behind every one small step, there is the value of effort waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

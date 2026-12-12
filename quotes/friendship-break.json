@@ -878,5 +878,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0068",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, దూరమైన మిత్రుడు ఇచ్చిన క్షమించి ముందుకు సాగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, forgiving and moving on from a distant friend stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0069",
+    "category": "friendship-break",
+    "telugu": "ప్రతి దూరమైన మిత్రుడు వెనుక క్షమించి ముందుకు సాగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a distant friend, there is forgiving and moving on waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0070",
+    "category": "friendship-break",
+    "telugu": "కొన్ని చెదిరిన నమ్మకం మనకు మన విలువను గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some broken trust teach us recognizing our worth.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
