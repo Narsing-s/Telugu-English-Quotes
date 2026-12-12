@@ -6,7 +6,9 @@ const root = new URL("../", import.meta.url);
 const categories = ["memories","friendship","friendship-break","love","heartbreak","life","motivation","devotional","attitude","self-respect","family","loneliness","indirect-quotes"];
 const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
 assert.match(html, /advanced\.js/, "advanced module must be loaded");
-for (const file of ["app.js","advanced.js","styles.css","sw.js","manifest.webmanifest"]) {
+assert.match(html, /emotion-lab\.js/, "emotion and language lab must be loaded");
+for (const id of ["emotionInput","voiceStart","lessonReveal","dialectSelect","quoteBookExport","labDailyShare"]) assert.match(html, new RegExp(`id="${id}"`), `missing feature control: ${id}`);
+for (const file of ["app.js","advanced.js","emotion-lab.js","styles.css","sw.js","manifest.webmanifest"]) {
   await readFile(new URL("../" + file, import.meta.url), "utf8");
 }
 let total = 0;
