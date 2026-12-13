@@ -583,5 +583,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0046",
+    "category": "family",
+    "telugu": "కొన్ని చిన్న త్యాగాలు మనకు ఒకరికొకరు తోడుగా ఉండడాన్ని నేర్పిస్తాయి.",
+    "english": "Some small sacrifices teach us supporting one another.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0047",
+    "category": "family",
+    "telugu": "కాలం మారినా, చిన్న త్యాగాలు ఇచ్చిన ఒకరికొకరు తోడుగా ఉండడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, supporting one another from small sacrifices stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -583,5 +583,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0046",
+    "category": "self-respect",
+    "telugu": "కొన్ని స్వతంత్రత మనకు గౌరవంగా జీవించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some independence teach us living with dignity.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0047",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, స్వతంత్రత ఇచ్చిన గౌరవంగా జీవించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, living with dignity from independence stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

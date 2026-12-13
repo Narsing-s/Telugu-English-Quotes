@@ -583,5 +583,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0046",
+    "category": "life",
+    "telugu": "కొన్ని అనుకోని మార్పు మనకు చిన్న విజయాన్ని గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some an unexpected change teach us noticing small victories.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0047",
+    "category": "life",
+    "telugu": "కాలం మారినా, అనుకోని మార్పు ఇచ్చిన చిన్న విజయాన్ని గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, noticing small victories from an unexpected change stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -583,5 +583,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0046",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని దూరంగా ఉన్న చూపు మనకు సమయంతో అర్థమవుతుంది నేర్పిస్తాయి.",
+    "english": "Some a distant glance teach us becomes clear with time.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0047",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, దూరంగా ఉన్న చూపు ఇచ్చిన సమయంతో అర్థమవుతుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, becomes clear with time from a distant glance stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

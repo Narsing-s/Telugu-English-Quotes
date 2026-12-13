@@ -856,5 +856,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0067",
+    "category": "friendship",
+    "telugu": "కొన్ని కష్టకాలంలో తోడు మనకు క్షమించే మనసును నేర్పిస్తాయి.",
+    "english": "Some support in hard times teach us a forgiving heart.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0068",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, కష్టకాలంలో తోడు ఇచ్చిన క్షమించే మనసును మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, a forgiving heart from support in hard times stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0069",
+    "category": "friendship",
+    "telugu": "ప్రతి కష్టకాలంలో తోడు వెనుక క్షమించే మనసును దాగి ఉంటుంది.",
+    "english": "Behind every support in hard times, there is a forgiving heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

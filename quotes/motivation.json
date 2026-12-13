@@ -583,5 +583,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0046",
+    "category": "motivation",
+    "telugu": "కొన్ని కలల కోసం చేసే పని మనకు పట్టుదల గొప్పతనాన్ని నేర్పిస్తాయి.",
+    "english": "Some work toward a dream teach us the power of persistence.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0047",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, కలల కోసం చేసే పని ఇచ్చిన పట్టుదల గొప్పతనాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the power of persistence from work toward a dream stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

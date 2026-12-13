@@ -583,5 +583,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0046",
+    "category": "loneliness",
+    "telugu": "కొన్ని మనసులోని మాట మనకు కొత్త బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some the words in our heart teach us new strength.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0047",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, మనసులోని మాట ఇచ్చిన కొత్త బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, new strength from the words in our heart stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
