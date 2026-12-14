@@ -956,5 +956,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0074",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మౌనంగా మారిన బంధం ఇచ్చిన విడిచిపెట్టే ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the courage to let go from a silent bond stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0075",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మౌనంగా మారిన బంధం వెనుక విడిచిపెట్టే ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a silent bond, there is the courage to let go waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0076",
+    "category": "friendship-break",
+    "telugu": "కొన్ని పాత పరిచయం మనకు నిజమైన బంధాన్ని గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some an old connection teach us recognizing genuine bonds.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

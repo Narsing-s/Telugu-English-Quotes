@@ -609,5 +609,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0048",
+    "category": "motivation",
+    "telugu": "ప్రతి కలల కోసం చేసే పని వెనుక పట్టుదల గొప్పతనాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every work toward a dream, there is the power of persistence waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0049",
+    "category": "motivation",
+    "telugu": "కొన్ని విఫలమైన ప్రయత్నం మనకు ఓటమిని దాటే శక్తిని నేర్పిస్తాయి.",
+    "english": "Some a failed attempt teach us strength to overcome failure.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

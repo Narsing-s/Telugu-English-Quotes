@@ -609,5 +609,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0048",
+    "category": "attitude",
+    "telugu": "ప్రతి నిజాయితీ వెనుక నిలకడను దాగి ఉంటుంది.",
+    "english": "Behind every honesty, there is consistency waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0049",
+    "category": "attitude",
+    "telugu": "కొన్ని మన సమయం మనకు గౌరవాన్ని సంపాదించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our time teach us earning respect.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

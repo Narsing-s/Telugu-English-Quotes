@@ -609,5 +609,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0048",
+    "category": "loneliness",
+    "telugu": "ప్రతి మనసులోని మాట వెనుక కొత్త బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the words in our heart, there is new strength waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0049",
+    "category": "loneliness",
+    "telugu": "కొన్ని దూరమైన మనుషులు మనకు స్వీయ ప్రేమను నేర్పిస్తాయి.",
+    "english": "Some people who drifted away teach us self-love.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -609,5 +609,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0048",
+    "category": "life",
+    "telugu": "ప్రతి అనుకోని మార్పు వెనుక చిన్న విజయాన్ని గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an unexpected change, there is noticing small victories waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0049",
+    "category": "life",
+    "telugu": "కొన్ని నెమ్మదైన అడుగు మనకు మనల్ని మనం తెలుసుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a slow step teach us knowing ourselves.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

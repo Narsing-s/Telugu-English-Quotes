@@ -895,5 +895,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0070",
+    "category": "friendship",
+    "telugu": "కొన్ని పంచుకున్న నవ్వులు మనకు సంతోషాన్ని పంచుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some shared laughter teach us sharing happiness.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0071",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, పంచుకున్న నవ్వులు ఇచ్చిన సంతోషాన్ని పంచుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, sharing happiness from shared laughter stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0072",
+    "category": "friendship",
+    "telugu": "ప్రతి పంచుకున్న నవ్వులు వెనుక సంతోషాన్ని పంచుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every shared laughter, there is sharing happiness waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

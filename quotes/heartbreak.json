@@ -609,5 +609,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0048",
+    "category": "heartbreak",
+    "telugu": "ప్రతి మారిన బంధం వెనుక నిశ్శబ్దంలో బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a changed relationship, there is strength in silence waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0049",
+    "category": "heartbreak",
+    "telugu": "కొన్ని ఒంటరి రాత్రి మనకు విడిచిపెట్టే ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some a lonely night teach us the courage to let go.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

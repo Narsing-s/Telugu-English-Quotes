@@ -609,5 +609,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0048",
+    "category": "family",
+    "telugu": "ప్రతి చిన్న త్యాగాలు వెనుక ఒకరికొకరు తోడుగా ఉండడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every small sacrifices, there is supporting one another waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0049",
+    "category": "family",
+    "telugu": "కొన్ని ఇంటి జ్ఞాపకాలు మనకు త్యాగం విలువను నేర్పిస్తాయి.",
+    "english": "Some memories of home teach us the value of sacrifice.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
