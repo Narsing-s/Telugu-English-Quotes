@@ -921,5 +921,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0072",
+    "category": "love",
+    "telugu": "ప్రతి కలిసి గడిపిన క్షణం వెనుక నమ్మకానికి బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a moment together, there is the strength of trust waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0073",
+    "category": "love",
+    "telugu": "కొన్ని ఆప్యాయమైన మాట మనకు ప్రేమలో ఓర్పును నేర్పిస్తాయి.",
+    "english": "Some an affectionate word teach us patience in love.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0074",
+    "category": "love",
+    "telugu": "కాలం మారినా, ఆప్యాయమైన మాట ఇచ్చిన ప్రేమలో ఓర్పును మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, patience in love from an affectionate word stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -635,5 +635,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0050",
+    "category": "life",
+    "telugu": "కాలం మారినా, నెమ్మదైన అడుగు ఇచ్చిన మనల్ని మనం తెలుసుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, knowing ourselves from a slow step stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0051",
+    "category": "life",
+    "telugu": "ప్రతి నెమ్మదైన అడుగు వెనుక మనల్ని మనం తెలుసుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a slow step, there is knowing ourselves waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

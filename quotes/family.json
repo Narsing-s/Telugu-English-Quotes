@@ -635,5 +635,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0050",
+    "category": "family",
+    "telugu": "కాలం మారినా, ఇంటి జ్ఞాపకాలు ఇచ్చిన త్యాగం విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of sacrifice from memories of home stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0051",
+    "category": "family",
+    "telugu": "ప్రతి ఇంటి జ్ఞాపకాలు వెనుక త్యాగం విలువను దాగి ఉంటుంది.",
+    "english": "Behind every memories of home, there is the value of sacrifice waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

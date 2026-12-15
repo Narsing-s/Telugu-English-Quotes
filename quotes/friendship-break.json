@@ -995,5 +995,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0077",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, పాత పరిచయం ఇచ్చిన నిజమైన బంధాన్ని గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, recognizing genuine bonds from an old connection stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0078",
+    "category": "friendship-break",
+    "telugu": "ప్రతి పాత పరిచయం వెనుక నిజమైన బంధాన్ని గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an old connection, there is recognizing genuine bonds waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0079",
+    "category": "friendship-break",
+    "telugu": "కొన్ని చెప్పని బాధ మనకు హద్దులు పెట్టుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some unspoken hurt teach us setting boundaries.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

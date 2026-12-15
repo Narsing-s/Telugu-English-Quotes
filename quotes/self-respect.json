@@ -635,5 +635,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0050",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన సమయం ఇచ్చిన ఆరోగ్యకరమైన హద్దులను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, healthy boundaries from our time stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0051",
+    "category": "self-respect",
+    "telugu": "ప్రతి మన సమయం వెనుక ఆరోగ్యకరమైన హద్దులను దాగి ఉంటుంది.",
+    "english": "Behind every our time, there is healthy boundaries waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

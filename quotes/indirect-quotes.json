@@ -635,5 +635,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0050",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, చిన్న సంకేతం ఇచ్చిన మనుషుల నిజ స్వభావాన్ని తెలియజేస్తుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, reveals people's true nature from a subtle sign stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0051",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి చిన్న సంకేతం వెనుక మనుషుల నిజ స్వభావాన్ని తెలియజేస్తుంది దాగి ఉంటుంది.",
+    "english": "Behind every a subtle sign, there is reveals people's true nature waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

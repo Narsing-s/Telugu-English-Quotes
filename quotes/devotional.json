@@ -635,5 +635,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0050",
+    "category": "devotional",
+    "telugu": "కాలం మారినా, మనస్ఫూర్తి పిలుపు ఇచ్చిన వినయాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, humility from a heartfelt prayer stays with us.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0051",
+    "category": "devotional",
+    "telugu": "ప్రతి మనస్ఫూర్తి పిలుపు వెనుక వినయాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a heartfelt prayer, there is humility waiting to be understood.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

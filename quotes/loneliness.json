@@ -635,5 +635,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0050",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, దూరమైన మనుషులు ఇచ్చిన స్వీయ ప్రేమను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, self-love from people who drifted away stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0051",
+    "category": "loneliness",
+    "telugu": "ప్రతి దూరమైన మనుషులు వెనుక స్వీయ ప్రేమను దాగి ఉంటుంది.",
+    "english": "Behind every people who drifted away, there is self-love waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
