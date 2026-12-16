@@ -661,5 +661,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0052",
+    "category": "self-respect",
+    "telugu": "కొన్ని నిజాయితీ మనకు మనల్ని మనం గౌరవించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some honesty teach us respecting ourselves.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0053",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, నిజాయితీ ఇచ్చిన మనల్ని మనం గౌరవించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, respecting ourselves from honesty stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -661,5 +661,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0052",
+    "category": "devotional",
+    "telugu": "కొన్ని ధర్మ మార్గం మనకు మనసుకు ప్రశాంతతను నేర్పిస్తాయి.",
+    "english": "Some the path of dharma teach us peace to the heart.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0053",
+    "category": "devotional",
+    "telugu": "కాలం మారినా, ధర్మ మార్గం ఇచ్చిన మనసుకు ప్రశాంతతను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, peace to the heart from the path of dharma stays with us.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

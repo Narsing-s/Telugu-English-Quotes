@@ -661,5 +661,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0052",
+    "category": "life",
+    "telugu": "కొన్ని మన నిర్ణయం మనకు ఓర్పు విలువను నేర్పిస్తాయి.",
+    "english": "Some our decision teach us the value of patience.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0053",
+    "category": "life",
+    "telugu": "కాలం మారినా, మన నిర్ణయం ఇచ్చిన ఓర్పు విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of patience from our decision stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

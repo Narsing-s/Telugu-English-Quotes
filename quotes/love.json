@@ -960,5 +960,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0075",
+    "category": "love",
+    "telugu": "ప్రతి ఆప్యాయమైన మాట వెనుక ప్రేమలో ఓర్పును దాగి ఉంటుంది.",
+    "english": "Behind every an affectionate word, there is patience in love waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0076",
+    "category": "love",
+    "telugu": "కొన్ని నమ్మకమైన తోడు మనకు నిజాయితీ అందాన్ని నేర్పిస్తాయి.",
+    "english": "Some a dependable partner teach us the beauty of honesty.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0077",
+    "category": "love",
+    "telugu": "కాలం మారినా, నమ్మకమైన తోడు ఇచ్చిన నిజాయితీ అందాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the beauty of honesty from a dependable partner stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

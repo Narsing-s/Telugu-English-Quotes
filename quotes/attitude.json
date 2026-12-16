@@ -661,5 +661,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0052",
+    "category": "attitude",
+    "telugu": "కొన్ని మన లక్ష్యం మనకు మన విలువను చూపించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our goal teach us showing our worth.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0053",
+    "category": "attitude",
+    "telugu": "కాలం మారినా, మన లక్ష్యం ఇచ్చిన మన విలువను చూపించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, showing our worth from our goal stays with us.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

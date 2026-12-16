@@ -661,5 +661,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0052",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని నిశ్శబ్ద సమాధానం మనకు చాలా విషయాలను బయటపెడుతుంది నేర్పిస్తాయి.",
+    "english": "Some a silent reply teach us reveals many things.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0053",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, నిశ్శబ్ద సమాధానం ఇచ్చిన చాలా విషయాలను బయటపెడుతుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, reveals many things from a silent reply stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

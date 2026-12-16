@@ -661,5 +661,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0052",
+    "category": "motivation",
+    "telugu": "కొన్ని నిరంతర సాధన మనకు పెద్ద విజయానికి దారిని నేర్పిస్తాయి.",
+    "english": "Some consistent practice teach us the path to great success.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0053",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, నిరంతర సాధన ఇచ్చిన పెద్ద విజయానికి దారిని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the path to great success from consistent practice stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

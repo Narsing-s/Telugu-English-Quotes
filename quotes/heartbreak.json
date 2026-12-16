@@ -661,5 +661,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0052",
+    "category": "heartbreak",
+    "telugu": "కొన్ని చివరి సందేశం మనకు మళ్లీ నిలబడే శక్తిని నేర్పిస్తాయి.",
+    "english": "Some the last message teach us the strength to stand again.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0053",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, చివరి సందేశం ఇచ్చిన మళ్లీ నిలబడే శక్తిని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the strength to stand again from the last message stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

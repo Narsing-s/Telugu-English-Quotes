@@ -661,5 +661,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0052",
+    "category": "loneliness",
+    "telugu": "కొన్ని ఒంటరి ప్రయాణం మనకు మనల్ని మనం అర్థం చేసుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a journey alone teach us understanding ourselves.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0053",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, ఒంటరి ప్రయాణం ఇచ్చిన మనల్ని మనం అర్థం చేసుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, understanding ourselves from a journey alone stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
