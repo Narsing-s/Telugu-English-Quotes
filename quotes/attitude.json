@@ -687,5 +687,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0054",
+    "category": "attitude",
+    "telugu": "ప్రతి మన లక్ష్యం వెనుక మన విలువను చూపించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our goal, there is showing our worth waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0055",
+    "category": "attitude",
+    "telugu": "కొన్ని ధైర్యమైన అడుగు మనకు స్పష్టతను నేర్పిస్తాయి.",
+    "english": "Some a bold step teach us clarity.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

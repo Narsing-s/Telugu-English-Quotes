@@ -687,5 +687,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0054",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి నిశ్శబ్ద సమాధానం వెనుక చాలా విషయాలను బయటపెడుతుంది దాగి ఉంటుంది.",
+    "english": "Behind every a silent reply, there is reveals many things waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0055",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని మారిన ప్రాధాన్యత మనకు మనకు పాఠం నేర్పుతుంది నేర్పిస్తాయి.",
+    "english": "Some a changed priority teach us teaches us a lesson.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -687,5 +687,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0054",
+    "category": "heartbreak",
+    "telugu": "ప్రతి చివరి సందేశం వెనుక మళ్లీ నిలబడే శక్తిని దాగి ఉంటుంది.",
+    "english": "Behind every the last message, there is the strength to stand again waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0055",
+    "category": "heartbreak",
+    "telugu": "కొన్ని నిశ్శబ్ద వీడ్కోలు మనకు గతాన్ని అంగీకరించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a silent goodbye teach us accepting the past.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

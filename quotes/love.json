@@ -999,5 +999,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0078",
+    "category": "love",
+    "telugu": "ప్రతి నమ్మకమైన తోడు వెనుక నిజాయితీ అందాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a dependable partner, there is the beauty of honesty waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0079",
+    "category": "love",
+    "telugu": "కొన్ని మనస్ఫూర్తి నవ్వు మనకు మనసుకు ప్రశాంతతను నేర్పిస్తాయి.",
+    "english": "Some a heartfelt smile teach us peace to the heart.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0080",
+    "category": "love",
+    "telugu": "కాలం మారినా, మనస్ఫూర్తి నవ్వు ఇచ్చిన మనసుకు ప్రశాంతతను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, peace to the heart from a heartfelt smile stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

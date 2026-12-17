@@ -687,5 +687,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0054",
+    "category": "life",
+    "telugu": "ప్రతి మన నిర్ణయం వెనుక ఓర్పు విలువను దాగి ఉంటుంది.",
+    "english": "Behind every our decision, there is the value of patience waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0055",
+    "category": "life",
+    "telugu": "కొన్ని ఓటమి తర్వాతి రోజు మనకు ముందుకు సాగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some the day after failure teach us moving forward.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

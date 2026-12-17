@@ -687,5 +687,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0054",
+    "category": "motivation",
+    "telugu": "ప్రతి నిరంతర సాధన వెనుక పెద్ద విజయానికి దారిని దాగి ఉంటుంది.",
+    "english": "Behind every consistent practice, there is the path to great success waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0055",
+    "category": "motivation",
+    "telugu": "కొన్ని మన లక్ష్యం మనకు సమయపాలన విలువను నేర్పిస్తాయి.",
+    "english": "Some our goal teach us the value of time.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
