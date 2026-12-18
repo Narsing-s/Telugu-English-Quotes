@@ -713,5 +713,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0056",
+    "category": "life",
+    "telugu": "కాలం మారినా, ఓటమి తర్వాతి రోజు ఇచ్చిన ముందుకు సాగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, moving forward from the day after failure stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0057",
+    "category": "life",
+    "telugu": "ప్రతి ఓటమి తర్వాతి రోజు వెనుక ముందుకు సాగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the day after failure, there is moving forward waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

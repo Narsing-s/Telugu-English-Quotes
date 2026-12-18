@@ -1112,5 +1112,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0086",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మారిన ప్రాధాన్యతలు ఇచ్చిన కొత్త ఆరంభాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, a fresh beginning from changed priorities stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0087",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మారిన ప్రాధాన్యతలు వెనుక కొత్త ఆరంభాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every changed priorities, there is a fresh beginning waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0088",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మిగిలిన జ్ఞాపకాలు మనకు ఒంటరిగా ఎదగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some memories left behind teach us growing independently.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

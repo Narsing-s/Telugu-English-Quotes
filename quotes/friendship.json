@@ -1051,5 +1051,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0082",
+    "category": "friendship",
+    "telugu": "కొన్ని చిన్న సహాయం మనకు తోడుగా ఉండే బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some a small act of help teach us the strength of support.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0083",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, చిన్న సహాయం ఇచ్చిన తోడుగా ఉండే బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the strength of support from a small act of help stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0084",
+    "category": "friendship",
+    "telugu": "ప్రతి చిన్న సహాయం వెనుక తోడుగా ఉండే బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a small act of help, there is the strength of support waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

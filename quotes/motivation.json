@@ -713,5 +713,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0056",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, మన లక్ష్యం ఇచ్చిన సమయపాలన విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of time from our goal stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0057",
+    "category": "motivation",
+    "telugu": "ప్రతి మన లక్ష్యం వెనుక సమయపాలన విలువను దాగి ఉంటుంది.",
+    "english": "Behind every our goal, there is the value of time waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

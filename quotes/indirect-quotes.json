@@ -713,5 +713,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0056",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, మారిన ప్రాధాన్యత ఇచ్చిన మనకు పాఠం నేర్పుతుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, teaches us a lesson from a changed priority stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0057",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి మారిన ప్రాధాన్యత వెనుక మనకు పాఠం నేర్పుతుంది దాగి ఉంటుంది.",
+    "english": "Behind every a changed priority, there is teaches us a lesson waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

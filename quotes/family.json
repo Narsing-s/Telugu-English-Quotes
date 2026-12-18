@@ -713,5 +713,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0056",
+    "category": "family",
+    "telugu": "కాలం మారినా, అన్నదమ్ముల ప్రేమ ఇచ్చిన గౌరవాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, respect from brotherly love stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0057",
+    "category": "family",
+    "telugu": "ప్రతి అన్నదమ్ముల ప్రేమ వెనుక గౌరవాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every brotherly love, there is respect waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

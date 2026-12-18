@@ -713,5 +713,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0056",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, నిశ్శబ్ద రాత్రి ఇచ్చిన ప్రశాంతతను వెతకడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, finding peace from a quiet night stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0057",
+    "category": "loneliness",
+    "telugu": "ప్రతి నిశ్శబ్ద రాత్రి వెనుక ప్రశాంతతను వెతకడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a quiet night, there is finding peace waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
