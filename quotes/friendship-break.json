@@ -1151,5 +1151,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0089",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మిగిలిన జ్ఞాపకాలు ఇచ్చిన ఒంటరిగా ఎదగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, growing independently from memories left behind stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0090",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మిగిలిన జ్ఞాపకాలు వెనుక ఒంటరిగా ఎదగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every memories left behind, there is growing independently waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0091",
+    "category": "friendship-break",
+    "telugu": "కొన్ని ముగిసిన స్నేహం మనకు మన విలువను గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some an ended friendship teach us recognizing our worth.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

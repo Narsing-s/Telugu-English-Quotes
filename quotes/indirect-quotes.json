@@ -739,5 +739,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0058",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని ఒక చిన్న గుర్తు మనకు మాటలకంటే ఎక్కువ చెబుతుంది నేర్పిస్తాయి.",
+    "english": "Some a small sign teach us says more than words.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0059",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, ఒక చిన్న గుర్తు ఇచ్చిన మాటలకంటే ఎక్కువ చెబుతుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, says more than words from a small sign stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

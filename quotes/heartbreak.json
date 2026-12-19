@@ -739,5 +739,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0058",
+    "category": "heartbreak",
+    "telugu": "కొన్ని దాచుకున్న భావాలు మనకు ఓర్పుతో ముందుకు సాగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some hidden feelings teach us moving forward patiently.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0059",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, దాచుకున్న భావాలు ఇచ్చిన ఓర్పుతో ముందుకు సాగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, moving forward patiently from hidden feelings stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

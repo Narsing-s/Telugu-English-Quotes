@@ -1090,5 +1090,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0085",
+    "category": "friendship",
+    "telugu": "కొన్ని పాత స్నేహ బంధం మనకు గౌరవాన్ని నేర్పిస్తాయి.",
+    "english": "Some an old friendship teach us respect.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0086",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, పాత స్నేహ బంధం ఇచ్చిన గౌరవాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, respect from an old friendship stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0087",
+    "category": "friendship",
+    "telugu": "ప్రతి పాత స్నేహ బంధం వెనుక గౌరవాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an old friendship, there is respect waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

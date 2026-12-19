@@ -739,5 +739,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0058",
+    "category": "self-respect",
+    "telugu": "కొన్ని మన గౌరవం మనకు మనశ్శాంతిని ఎంచుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our dignity teach us choosing peace.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0059",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన గౌరవం ఇచ్చిన మనశ్శాంతిని ఎంచుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, choosing peace from our dignity stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

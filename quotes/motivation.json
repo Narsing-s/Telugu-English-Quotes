@@ -739,5 +739,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0058",
+    "category": "motivation",
+    "telugu": "కొన్ని ఆత్మవిశ్వాసం మనకు ముందుకు వెళ్లే ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some self-belief teach us courage to move ahead.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0059",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, ఆత్మవిశ్వాసం ఇచ్చిన ముందుకు వెళ్లే ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, courage to move ahead from self-belief stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

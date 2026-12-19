@@ -739,5 +739,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0058",
+    "category": "attitude",
+    "telugu": "కొన్ని మన వ్యక్తిత్వం మనకు మన దారిలో నడవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our character teach us walking our own path.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0059",
+    "category": "attitude",
+    "telugu": "కాలం మారినా, మన వ్యక్తిత్వం ఇచ్చిన మన దారిలో నడవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, walking our own path from our character stays with us.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
