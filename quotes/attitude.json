@@ -765,5 +765,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0060",
+    "category": "attitude",
+    "telugu": "ప్రతి మన వ్యక్తిత్వం వెనుక మన దారిలో నడవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our character, there is walking our own path waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0061",
+    "category": "attitude",
+    "telugu": "కొన్ని ఆత్మవిశ్వాసం మనకు హద్దులను కాపాడుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some self-confidence teach us protecting boundaries.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

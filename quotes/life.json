@@ -765,5 +765,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0060",
+    "category": "life",
+    "telugu": "ప్రతి సాధారణ క్షణం వెనుక ప్రతి రోజును గౌరవించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an ordinary moment, there is valuing each day waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0061",
+    "category": "life",
+    "telugu": "కొన్ని జీవిత ప్రయాణం మనకు మళ్లీ ప్రయత్నించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some the journey of life teach us trying again.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

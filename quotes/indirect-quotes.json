@@ -765,5 +765,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0060",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి ఒక చిన్న గుర్తు వెనుక మాటలకంటే ఎక్కువ చెబుతుంది దాగి ఉంటుంది.",
+    "english": "Behind every a small sign, there is says more than words waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0061",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని కొన్ని మాటలు మనకు సమాధానం చెప్పగలదు నేర్పిస్తాయి.",
+    "english": "Some some words teach us can speak for itself.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

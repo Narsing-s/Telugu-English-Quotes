@@ -1190,5 +1190,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0092",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, ముగిసిన స్నేహం ఇచ్చిన మన విలువను గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, recognizing our worth from an ended friendship stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0093",
+    "category": "friendship-break",
+    "telugu": "ప్రతి ముగిసిన స్నేహం వెనుక మన విలువను గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an ended friendship, there is recognizing our worth waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0094",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మారిపోయిన మాటలు మనకు విడిచిపెట్టే ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some changed words teach us the courage to let go.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

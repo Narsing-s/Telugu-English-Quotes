@@ -765,5 +765,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0060",
+    "category": "loneliness",
+    "telugu": "ప్రతి మనతో మనం గడిపే క్షణం వెనుక ఓర్పును దాగి ఉంటుంది.",
+    "english": "Behind every a moment with ourselves, there is patience waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0061",
+    "category": "loneliness",
+    "telugu": "కొన్ని ఒంటరి సాయంత్రం మనకు మనసుకు ఓదార్పును నేర్పిస్తాయి.",
+    "english": "Some a lonely evening teach us comfort to the heart.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

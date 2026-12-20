@@ -765,5 +765,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0060",
+    "category": "family",
+    "telugu": "ప్రతి కుటుంబ ఐక్యత వెనుక మన మూలాలను గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every family unity, there is remembering our roots waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0061",
+    "category": "family",
+    "telugu": "కొన్ని కుటుంబ ప్రేమ మనకు కలిసి ఉండే బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some family love teach us the strength of togetherness.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

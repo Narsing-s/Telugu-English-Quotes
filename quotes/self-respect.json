@@ -765,5 +765,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0060",
+    "category": "self-respect",
+    "telugu": "ప్రతి మన గౌరవం వెనుక మనశ్శాంతిని ఎంచుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our dignity, there is choosing peace waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0061",
+    "category": "self-respect",
+    "telugu": "కొన్ని ఆత్మగౌరవం మనకు మన విలువను కాపాడుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some self-respect teach us protecting our worth.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

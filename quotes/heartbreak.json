@@ -765,5 +765,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0060",
+    "category": "heartbreak",
+    "telugu": "ప్రతి దాచుకున్న భావాలు వెనుక ఓర్పుతో ముందుకు సాగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every hidden feelings, there is moving forward patiently waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0061",
+    "category": "heartbreak",
+    "telugu": "కొన్ని విరిగిన హృదయం మనకు మన విలువను గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a broken heart teach us recognizing our worth.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
