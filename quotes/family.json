@@ -791,5 +791,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0062",
+    "category": "family",
+    "telugu": "కాలం మారినా, కుటుంబ ప్రేమ ఇచ్చిన కలిసి ఉండే బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the strength of togetherness from family love stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0063",
+    "category": "family",
+    "telugu": "ప్రతి కుటుంబ ప్రేమ వెనుక కలిసి ఉండే బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every family love, there is the strength of togetherness waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

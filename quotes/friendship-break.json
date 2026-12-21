@@ -1229,5 +1229,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0095",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మారిపోయిన మాటలు ఇచ్చిన విడిచిపెట్టే ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the courage to let go from changed words stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0096",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మారిపోయిన మాటలు వెనుక విడిచిపెట్టే ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every changed words, there is the courage to let go waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0097",
+    "category": "friendship-break",
+    "telugu": "కొన్ని దూరమైన మిత్రుడు మనకు నిజమైన బంధాన్ని గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a distant friend teach us recognizing genuine bonds.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

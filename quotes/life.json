@@ -791,5 +791,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0062",
+    "category": "life",
+    "telugu": "కాలం మారినా, జీవిత ప్రయాణం ఇచ్చిన మళ్లీ ప్రయత్నించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, trying again from the journey of life stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0063",
+    "category": "life",
+    "telugu": "ప్రతి జీవిత ప్రయాణం వెనుక మళ్లీ ప్రయత్నించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the journey of life, there is trying again waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

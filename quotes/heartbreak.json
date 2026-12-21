@@ -791,5 +791,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0062",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, విరిగిన హృదయం ఇచ్చిన మన విలువను గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, recognizing our worth from a broken heart stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0063",
+    "category": "heartbreak",
+    "telugu": "ప్రతి విరిగిన హృదయం వెనుక మన విలువను గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a broken heart, there is recognizing our worth waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

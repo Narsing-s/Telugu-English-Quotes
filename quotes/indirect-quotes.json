@@ -791,5 +791,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0062",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, కొన్ని మాటలు ఇచ్చిన సమాధానం చెప్పగలదు మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, can speak for itself from some words stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0063",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి కొన్ని మాటలు వెనుక సమాధానం చెప్పగలదు దాగి ఉంటుంది.",
+    "english": "Behind every some words, there is can speak for itself waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -1155,5 +1155,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0090",
+    "category": "love",
+    "telugu": "ప్రతి గౌరవంతో కూడిన బంధం వెనుక ఒకరినొకరు అర్థం చేసుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a respectful bond, there is understanding one another waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0091",
+    "category": "love",
+    "telugu": "కొన్ని నిజమైన ప్రేమ మనకు నమ్మకానికి బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some true love teach us the strength of trust.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0092",
+    "category": "love",
+    "telugu": "కాలం మారినా, నిజమైన ప్రేమ ఇచ్చిన నమ్మకానికి బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the strength of trust from true love stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
