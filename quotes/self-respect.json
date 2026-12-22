@@ -817,5 +817,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0064",
+    "category": "self-respect",
+    "telugu": "కొన్ని మన హద్దులు మనకు ధైర్యంగా ముందుకు సాగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our boundaries teach us moving forward confidently.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0065",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన హద్దులు ఇచ్చిన ధైర్యంగా ముందుకు సాగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, moving forward confidently from our boundaries stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -1207,5 +1207,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0094",
+    "category": "friendship",
+    "telugu": "కొన్ని చిన్న పలకరింపు మనకు నమ్మకానికి విలువను నేర్పిస్తాయి.",
+    "english": "Some a simple greeting teach us the value of trust.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0095",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, చిన్న పలకరింపు ఇచ్చిన నమ్మకానికి విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of trust from a simple greeting stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0096",
+    "category": "friendship",
+    "telugu": "ప్రతి చిన్న పలకరింపు వెనుక నమ్మకానికి విలువను దాగి ఉంటుంది.",
+    "english": "Behind every a simple greeting, there is the value of trust waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

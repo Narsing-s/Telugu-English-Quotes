@@ -817,5 +817,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0064",
+    "category": "devotional",
+    "telugu": "కొన్ని ప్రతి ప్రార్థన మనకు ప్రేమను పంచడాన్ని నేర్పిస్తాయి.",
+    "english": "Some every prayer teach us sharing love.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0065",
+    "category": "devotional",
+    "telugu": "కాలం మారినా, ప్రతి ప్రార్థన ఇచ్చిన ప్రేమను పంచడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, sharing love from every prayer stays with us.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

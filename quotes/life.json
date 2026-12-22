@@ -817,5 +817,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0064",
+    "category": "life",
+    "telugu": "కొన్ని ప్రతి మలుపు మనకు మన బలాన్ని గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some every turn teach us recognizing our strength.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0065",
+    "category": "life",
+    "telugu": "కాలం మారినా, ప్రతి మలుపు ఇచ్చిన మన బలాన్ని గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, recognizing our strength from every turn stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

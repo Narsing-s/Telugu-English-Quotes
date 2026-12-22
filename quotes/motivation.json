@@ -817,5 +817,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0064",
+    "category": "motivation",
+    "telugu": "కొన్ని ప్రతి ఉదయం మనకు ప్రయత్నం విలువను నేర్పిస్తాయి.",
+    "english": "Some every morning teach us the value of effort.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0065",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, ప్రతి ఉదయం ఇచ్చిన ప్రయత్నం విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of effort from every morning stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
