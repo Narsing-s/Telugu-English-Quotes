@@ -843,5 +843,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0066",
+    "category": "family",
+    "telugu": "ప్రతి తల్లిదండ్రుల ఆశీర్వాదం వెనుక బంధాల గొప్పతనాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every parents' blessings, there is the beauty of family bonds waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0067",
+    "category": "family",
+    "telugu": "కొన్ని ఇంటి చిరునవ్వులు మనకు ఒకరికొకరు తోడుగా ఉండడాన్ని నేర్పిస్తాయి.",
+    "english": "Some smiles at home teach us supporting one another.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -843,5 +843,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0066",
+    "category": "heartbreak",
+    "telugu": "ప్రతి చెప్పని కన్నీళ్లు వెనుక మనలోని ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every unspoken tears, there is inner courage waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0067",
+    "category": "heartbreak",
+    "telugu": "కొన్ని దూరమైన ప్రేమ మనకు నిశ్శబ్దంలో బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some love that drifted away teach us strength in silence.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

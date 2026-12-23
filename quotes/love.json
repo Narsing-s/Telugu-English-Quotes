@@ -1233,5 +1233,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0096",
+    "category": "love",
+    "telugu": "ప్రతి చిన్న శ్రద్ధ వెనుక ప్రేమలో ఓర్పును దాగి ఉంటుంది.",
+    "english": "Behind every small acts of care, there is patience in love waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0097",
+    "category": "love",
+    "telugu": "కొన్ని ప్రియమైన వ్యక్తి మనకు నిజాయితీ అందాన్ని నేర్పిస్తాయి.",
+    "english": "Some a loved one teach us the beauty of honesty.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0098",
+    "category": "love",
+    "telugu": "కాలం మారినా, ప్రియమైన వ్యక్తి ఇచ్చిన నిజాయితీ అందాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the beauty of honesty from a loved one stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -843,5 +843,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0066",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి ఒక చిన్న మౌనం వెనుక నిశ్శబ్దంగా గుర్తు చేస్తుంది దాగి ఉంటుంది.",
+    "english": "Behind every a brief silence, there is quietly reminds us waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0067",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని కాలం ఇచ్చే సమాధానం మనకు సమయంతో అర్థమవుతుంది నేర్పిస్తాయి.",
+    "english": "Some time's answer teach us becomes clear with time.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -843,5 +843,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0066",
+    "category": "life",
+    "telugu": "ప్రతి ప్రతి మలుపు వెనుక మన బలాన్ని గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every every turn, there is recognizing our strength waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0067",
+    "category": "life",
+    "telugu": "కొన్ని చిన్న అనుభవం మనకు చిన్న విజయాన్ని గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a small experience teach us noticing small victories.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

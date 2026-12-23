@@ -843,5 +843,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0066",
+    "category": "attitude",
+    "telugu": "ప్రతి మన మౌనం వెనుక స్వతంత్రతను దాగి ఉంటుంది.",
+    "english": "Behind every our silence, there is independence waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0067",
+    "category": "attitude",
+    "telugu": "కొన్ని మన నిర్ణయం మనకు నిలకడను నేర్పిస్తాయి.",
+    "english": "Some our decision teach us consistency.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

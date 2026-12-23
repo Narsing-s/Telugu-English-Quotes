@@ -843,5 +843,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0066",
+    "category": "motivation",
+    "telugu": "ప్రతి ప్రతి ఉదయం వెనుక ప్రయత్నం విలువను దాగి ఉంటుంది.",
+    "english": "Behind every every morning, there is the value of effort waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0067",
+    "category": "motivation",
+    "telugu": "కొన్ని క్రమశిక్షణ మనకు పట్టుదల గొప్పతనాన్ని నేర్పిస్తాయి.",
+    "english": "Some discipline teach us the power of persistence.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
