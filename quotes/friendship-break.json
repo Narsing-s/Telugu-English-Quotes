@@ -1346,5 +1346,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0104",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మౌనంగా మారిన బంధం ఇచ్చిన మనశ్శాంతిని కాపాడుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, protecting peace of mind from a silent bond stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0105",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మౌనంగా మారిన బంధం వెనుక మనశ్శాంతిని కాపాడుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a silent bond, there is protecting peace of mind waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0106",
+    "category": "friendship-break",
+    "telugu": "కొన్ని పాత పరిచయం మనకు కొత్త ఆరంభాన్ని నేర్పిస్తాయి.",
+    "english": "Some an old connection teach us a fresh beginning.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

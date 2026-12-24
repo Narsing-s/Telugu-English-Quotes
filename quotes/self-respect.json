@@ -869,5 +869,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0068",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన విలువ ఇచ్చిన గౌరవంగా జీవించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, living with dignity from our worth stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0069",
+    "category": "self-respect",
+    "telugu": "ప్రతి మన విలువ వెనుక గౌరవంగా జీవించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our worth, there is living with dignity waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

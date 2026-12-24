@@ -869,5 +869,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0068",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, చెప్పని భావాలు ఇచ్చిన కొత్త బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, new strength from unspoken feelings stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0069",
+    "category": "loneliness",
+    "telugu": "ప్రతి చెప్పని భావాలు వెనుక కొత్త బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every unspoken feelings, there is new strength waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

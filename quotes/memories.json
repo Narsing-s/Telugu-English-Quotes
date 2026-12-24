@@ -1285,5 +1285,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0100",
+    "category": "memories",
+    "telugu": "కొన్ని చెప్పని కథలు మనకు కాలం విలువను నేర్పిస్తాయి.",
+    "english": "Some untold stories teach us the value of time.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0101",
+    "category": "memories",
+    "telugu": "కాలం మారినా, చెప్పని కథలు ఇచ్చిన కాలం విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of time from untold stories stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0102",
+    "category": "memories",
+    "telugu": "ప్రతి చెప్పని కథలు వెనుక కాలం విలువను దాగి ఉంటుంది.",
+    "english": "Behind every untold stories, there is the value of time waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

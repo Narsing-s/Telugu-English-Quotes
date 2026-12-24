@@ -869,5 +869,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0068",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, కాలం ఇచ్చే సమాధానం ఇచ్చిన సమయంతో అర్థమవుతుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, becomes clear with time from time's answer stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0069",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి కాలం ఇచ్చే సమాధానం వెనుక సమయంతో అర్థమవుతుంది దాగి ఉంటుంది.",
+    "english": "Behind every time's answer, there is becomes clear with time waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

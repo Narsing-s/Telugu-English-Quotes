@@ -869,5 +869,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0068",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, క్రమశిక్షణ ఇచ్చిన పట్టుదల గొప్పతనాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the power of persistence from discipline stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0069",
+    "category": "motivation",
+    "telugu": "ప్రతి క్రమశిక్షణ వెనుక పట్టుదల గొప్పతనాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every discipline, there is the power of persistence waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
