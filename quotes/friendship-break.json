@@ -1385,5 +1385,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0107",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, పాత పరిచయం ఇచ్చిన కొత్త ఆరంభాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, a fresh beginning from an old connection stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0108",
+    "category": "friendship-break",
+    "telugu": "ప్రతి పాత పరిచయం వెనుక కొత్త ఆరంభాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an old connection, there is a fresh beginning waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0109",
+    "category": "friendship-break",
+    "telugu": "కొన్ని చెప్పని బాధ మనకు ఒంటరిగా ఎదగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some unspoken hurt teach us growing independently.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

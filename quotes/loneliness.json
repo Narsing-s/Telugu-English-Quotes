@@ -895,5 +895,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0070",
+    "category": "loneliness",
+    "telugu": "కొన్ని ఎదురుచూపు మనకు స్వీయ ప్రేమను నేర్పిస్తాయి.",
+    "english": "Some waiting teach us self-love.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0071",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, ఎదురుచూపు ఇచ్చిన స్వీయ ప్రేమను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, self-love from waiting stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

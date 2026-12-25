@@ -895,5 +895,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0070",
+    "category": "life",
+    "telugu": "కొన్ని కష్టమైన రోజు మనకు మనల్ని మనం తెలుసుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a difficult day teach us knowing ourselves.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0071",
+    "category": "life",
+    "telugu": "కాలం మారినా, కష్టమైన రోజు ఇచ్చిన మనల్ని మనం తెలుసుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, knowing ourselves from a difficult day stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

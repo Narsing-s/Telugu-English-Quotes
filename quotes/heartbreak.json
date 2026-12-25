@@ -895,5 +895,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0070",
+    "category": "heartbreak",
+    "telugu": "కొన్ని మిగిలిన బాధ మనకు విడిచిపెట్టే ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some pain that remains teach us the courage to let go.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0071",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, మిగిలిన బాధ ఇచ్చిన విడిచిపెట్టే ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the courage to let go from pain that remains stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

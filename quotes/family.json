@@ -895,5 +895,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0070",
+    "category": "family",
+    "telugu": "కొన్ని కలిసి భోజనం మనకు త్యాగం విలువను నేర్పిస్తాయి.",
+    "english": "Some a meal together teach us the value of sacrifice.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0071",
+    "category": "family",
+    "telugu": "కాలం మారినా, కలిసి భోజనం ఇచ్చిన త్యాగం విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of sacrifice from a meal together stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
