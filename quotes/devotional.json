@@ -921,5 +921,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0072",
+    "category": "devotional",
+    "telugu": "ప్రతి దేవుని ఆశీర్వాదం వెనుక వినయాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every God's blessings, there is humility waiting to be understood.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0073",
+    "category": "devotional",
+    "telugu": "కొన్ని నిశ్శబ్ద ధ్యానం మనకు మనసుకు ప్రశాంతతను నేర్పిస్తాయి.",
+    "english": "Some silent meditation teach us peace to the heart.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

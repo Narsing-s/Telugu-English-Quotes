@@ -921,5 +921,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0072",
+    "category": "motivation",
+    "telugu": "ప్రతి పట్టుదల వెనుక ఓటమిని దాటే శక్తిని దాగి ఉంటుంది.",
+    "english": "Behind every determination, there is strength to overcome failure waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0073",
+    "category": "motivation",
+    "telugu": "కొన్ని ఒక చిన్న అడుగు మనకు పెద్ద విజయానికి దారిని నేర్పిస్తాయి.",
+    "english": "Some one small step teach us the path to great success.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

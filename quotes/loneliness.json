@@ -921,5 +921,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0072",
+    "category": "loneliness",
+    "telugu": "ప్రతి ఎదురుచూపు వెనుక స్వీయ ప్రేమను దాగి ఉంటుంది.",
+    "english": "Behind every waiting, there is self-love waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0073",
+    "category": "loneliness",
+    "telugu": "కొన్ని ఖాళీ సమయం మనకు మనల్ని మనం అర్థం చేసుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some empty time teach us understanding ourselves.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

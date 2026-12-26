@@ -921,5 +921,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0072",
+    "category": "self-respect",
+    "telugu": "ప్రతి మన నిర్ణయాలు వెనుక ఆరోగ్యకరమైన హద్దులను దాగి ఉంటుంది.",
+    "english": "Behind every our choices, there is healthy boundaries waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0073",
+    "category": "self-respect",
+    "telugu": "కొన్ని మనశ్శాంతి మనకు మనల్ని మనం గౌరవించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some peace of mind teach us respecting ourselves.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

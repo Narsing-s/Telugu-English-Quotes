@@ -921,5 +921,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0072",
+    "category": "heartbreak",
+    "telugu": "ప్రతి మిగిలిన బాధ వెనుక విడిచిపెట్టే ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every pain that remains, there is the courage to let go waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0073",
+    "category": "heartbreak",
+    "telugu": "కొన్ని నెరవేరని ఆశ మనకు మళ్లీ నిలబడే శక్తిని నేర్పిస్తాయి.",
+    "english": "Some an unfulfilled hope teach us the strength to stand again.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

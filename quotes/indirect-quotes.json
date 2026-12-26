@@ -921,5 +921,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0072",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి మారిన ప్రవర్తన వెనుక మనుషుల నిజ స్వభావాన్ని తెలియజేస్తుంది దాగి ఉంటుంది.",
+    "english": "Behind every changed behavior, there is reveals people's true nature waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0073",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని చెప్పని నిజం మనకు చాలా విషయాలను బయటపెడుతుంది నేర్పిస్తాయి.",
+    "english": "Some an unspoken truth teach us reveals many things.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

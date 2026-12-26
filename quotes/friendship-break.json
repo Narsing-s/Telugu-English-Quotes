@@ -1424,5 +1424,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0110",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, చెప్పని బాధ ఇచ్చిన ఒంటరిగా ఎదగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, growing independently from unspoken hurt stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0111",
+    "category": "friendship-break",
+    "telugu": "ప్రతి చెప్పని బాధ వెనుక ఒంటరిగా ఎదగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every unspoken hurt, there is growing independently waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0112",
+    "category": "friendship-break",
+    "telugu": "కొన్ని విడిపోయిన దారులు మనకు గతం నుంచి నేర్చుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some separate paths teach us learning from the past.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

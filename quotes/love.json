@@ -1350,5 +1350,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0105",
+    "category": "love",
+    "telugu": "ప్రతి ఆప్యాయమైన మాట వెనుక చిన్న విషయాల విలువను దాగి ఉంటుంది.",
+    "english": "Behind every an affectionate word, there is the value of little things waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0106",
+    "category": "love",
+    "telugu": "కొన్ని నమ్మకమైన తోడు మనకు కలిసి ఎదగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a dependable partner teach us growing together.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0107",
+    "category": "love",
+    "telugu": "కాలం మారినా, నమ్మకమైన తోడు ఇచ్చిన కలిసి ఎదగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, growing together from a dependable partner stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

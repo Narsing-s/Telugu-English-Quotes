@@ -921,5 +921,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0072",
+    "category": "attitude",
+    "telugu": "ప్రతి స్పష్టమైన ఆలోచన వెనుక గౌరవాన్ని సంపాదించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every clear thinking, there is earning respect waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0073",
+    "category": "attitude",
+    "telugu": "కొన్ని స్వతంత్రంగా నిలబడటం మనకు మన విలువను చూపించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some standing independently teach us showing our worth.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

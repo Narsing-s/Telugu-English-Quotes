@@ -921,5 +921,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0072",
+    "category": "family",
+    "telugu": "ప్రతి కలిసి భోజనం వెనుక త్యాగం విలువను దాగి ఉంటుంది.",
+    "english": "Behind every a meal together, there is the value of sacrifice waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0073",
+    "category": "family",
+    "telugu": "కొన్ని కుటుంబ సభ్యుల తోడు మనకు నిస్వార్థ ప్రేమను నేర్పిస్తాయి.",
+    "english": "Some support from family teach us selfless love.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

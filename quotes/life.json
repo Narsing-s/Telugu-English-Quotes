@@ -921,5 +921,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0072",
+    "category": "life",
+    "telugu": "ప్రతి కష్టమైన రోజు వెనుక మనల్ని మనం తెలుసుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a difficult day, there is knowing ourselves waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0073",
+    "category": "life",
+    "telugu": "కొన్ని కొత్త ఆరంభం మనకు ఓర్పు విలువను నేర్పిస్తాయి.",
+    "english": "Some a new beginning teach us the value of patience.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
