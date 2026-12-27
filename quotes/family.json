@@ -947,5 +947,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0074",
+    "category": "family",
+    "telugu": "కాలం మారినా, కుటుంబ సభ్యుల తోడు ఇచ్చిన నిస్వార్థ ప్రేమను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, selfless love from support from family stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0075",
+    "category": "family",
+    "telugu": "ప్రతి కుటుంబ సభ్యుల తోడు వెనుక నిస్వార్థ ప్రేమను దాగి ఉంటుంది.",
+    "english": "Behind every support from family, there is selfless love waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

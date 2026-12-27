@@ -947,5 +947,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0074",
+    "category": "life",
+    "telugu": "కాలం మారినా, కొత్త ఆరంభం ఇచ్చిన ఓర్పు విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of patience from a new beginning stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0075",
+    "category": "life",
+    "telugu": "ప్రతి కొత్త ఆరంభం వెనుక ఓర్పు విలువను దాగి ఉంటుంది.",
+    "english": "Behind every a new beginning, there is the value of patience waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

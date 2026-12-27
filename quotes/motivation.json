@@ -947,5 +947,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0074",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, ఒక చిన్న అడుగు ఇచ్చిన పెద్ద విజయానికి దారిని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the path to great success from one small step stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0075",
+    "category": "motivation",
+    "telugu": "ప్రతి ఒక చిన్న అడుగు వెనుక పెద్ద విజయానికి దారిని దాగి ఉంటుంది.",
+    "english": "Behind every one small step, there is the path to great success waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -1389,5 +1389,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0108",
+    "category": "love",
+    "telugu": "ప్రతి నమ్మకమైన తోడు వెనుక కలిసి ఎదగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a dependable partner, there is growing together waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0109",
+    "category": "love",
+    "telugu": "కొన్ని మనస్ఫూర్తి నవ్వు మనకు ఒకరినొకరు అర్థం చేసుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a heartfelt smile teach us understanding one another.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0110",
+    "category": "love",
+    "telugu": "కాలం మారినా, మనస్ఫూర్తి నవ్వు ఇచ్చిన ఒకరినొకరు అర్థం చేసుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, understanding one another from a heartfelt smile stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

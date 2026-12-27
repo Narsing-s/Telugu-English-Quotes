@@ -1402,5 +1402,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0109",
+    "category": "memories",
+    "telugu": "కొన్ని దూరమైన రోజులు మనకు మనుషుల విలువను నేర్పిస్తాయి.",
+    "english": "Some distant days teach us the value of people.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0110",
+    "category": "memories",
+    "telugu": "కాలం మారినా, దూరమైన రోజులు ఇచ్చిన మనుషుల విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of people from distant days stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0111",
+    "category": "memories",
+    "telugu": "ప్రతి దూరమైన రోజులు వెనుక మనుషుల విలువను దాగి ఉంటుంది.",
+    "english": "Behind every distant days, there is the value of people waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

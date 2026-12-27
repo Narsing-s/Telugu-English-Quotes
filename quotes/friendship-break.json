@@ -1463,5 +1463,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0113",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, విడిపోయిన దారులు ఇచ్చిన గతం నుంచి నేర్చుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, learning from the past from separate paths stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0114",
+    "category": "friendship-break",
+    "telugu": "ప్రతి విడిపోయిన దారులు వెనుక గతం నుంచి నేర్చుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every separate paths, there is learning from the past waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0115",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మారిన ప్రాధాన్యతలు మనకు మనసును బలపరచడాన్ని నేర్పిస్తాయి.",
+    "english": "Some changed priorities teach us strengthening the heart.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

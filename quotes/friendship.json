@@ -1402,5 +1402,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0109",
+    "category": "friendship",
+    "telugu": "కొన్ని మనస్ఫూర్తి మాటలు మనకు మాటలకంటే పనుల విలువను నేర్పిస్తాయి.",
+    "english": "Some sincere words teach us actions over words.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0110",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, మనస్ఫూర్తి మాటలు ఇచ్చిన మాటలకంటే పనుల విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, actions over words from sincere words stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0111",
+    "category": "friendship",
+    "telugu": "ప్రతి మనస్ఫూర్తి మాటలు వెనుక మాటలకంటే పనుల విలువను దాగి ఉంటుంది.",
+    "english": "Behind every sincere words, there is actions over words waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -947,5 +947,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0074",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మనశ్శాంతి ఇచ్చిన మనల్ని మనం గౌరవించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, respecting ourselves from peace of mind stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0075",
+    "category": "self-respect",
+    "telugu": "ప్రతి మనశ్శాంతి వెనుక మనల్ని మనం గౌరవించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every peace of mind, there is respecting ourselves waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
