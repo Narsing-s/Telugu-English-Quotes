@@ -973,5 +973,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0076",
+    "category": "motivation",
+    "telugu": "కొన్ని కలల కోసం చేసే పని మనకు సమయపాలన విలువను నేర్పిస్తాయి.",
+    "english": "Some work toward a dream teach us the value of time.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0077",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, కలల కోసం చేసే పని ఇచ్చిన సమయపాలన విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of time from work toward a dream stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

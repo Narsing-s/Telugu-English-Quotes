@@ -1502,5 +1502,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0116",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మారిన ప్రాధాన్యతలు ఇచ్చిన మనసును బలపరచడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, strengthening the heart from changed priorities stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0117",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మారిన ప్రాధాన్యతలు వెనుక మనసును బలపరచడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every changed priorities, there is strengthening the heart waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0118",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మిగిలిన జ్ఞాపకాలు మనకు క్షమించి ముందుకు సాగడాన్ని నేర్పిస్తాయి.",
+    "english": "Some memories left behind teach us forgiving and moving on.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

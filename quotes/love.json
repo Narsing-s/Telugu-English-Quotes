@@ -1428,5 +1428,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0111",
+    "category": "love",
+    "telugu": "ప్రతి మనస్ఫూర్తి నవ్వు వెనుక ఒకరినొకరు అర్థం చేసుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a heartfelt smile, there is understanding one another waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0112",
+    "category": "love",
+    "telugu": "కొన్ని దూరంలో ఉన్న ప్రేమ మనకు గౌరవం ప్రాముఖ్యతను నేర్పిస్తాయి.",
+    "english": "Some love across distance teach us the importance of respect.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0113",
+    "category": "love",
+    "telugu": "కాలం మారినా, దూరంలో ఉన్న ప్రేమ ఇచ్చిన గౌరవం ప్రాముఖ్యతను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the importance of respect from love across distance stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -973,5 +973,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0076",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని దూరంగా ఉన్న చూపు మనకు మనకు పాఠం నేర్పుతుంది నేర్పిస్తాయి.",
+    "english": "Some a distant glance teach us teaches us a lesson.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0077",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, దూరంగా ఉన్న చూపు ఇచ్చిన మనకు పాఠం నేర్పుతుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, teaches us a lesson from a distant glance stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

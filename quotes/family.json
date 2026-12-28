@@ -973,5 +973,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0076",
+    "category": "family",
+    "telugu": "కొన్ని చిన్న త్యాగాలు మనకు గౌరవాన్ని నేర్పిస్తాయి.",
+    "english": "Some small sacrifices teach us respect.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0077",
+    "category": "family",
+    "telugu": "కాలం మారినా, చిన్న త్యాగాలు ఇచ్చిన గౌరవాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, respect from small sacrifices stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

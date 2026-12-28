@@ -973,5 +973,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0076",
+    "category": "loneliness",
+    "telugu": "కొన్ని మనసులోని మాట మనకు ప్రశాంతతను వెతకడాన్ని నేర్పిస్తాయి.",
+    "english": "Some the words in our heart teach us finding peace.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0077",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, మనసులోని మాట ఇచ్చిన ప్రశాంతతను వెతకడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, finding peace from the words in our heart stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

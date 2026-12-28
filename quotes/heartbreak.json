@@ -973,5 +973,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0076",
+    "category": "heartbreak",
+    "telugu": "కొన్ని మారిన బంధం మనకు గతాన్ని అంగీకరించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a changed relationship teach us accepting the past.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0077",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, మారిన బంధం ఇచ్చిన గతాన్ని అంగీకరించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, accepting the past from a changed relationship stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
