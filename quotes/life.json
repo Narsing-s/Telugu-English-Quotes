@@ -999,5 +999,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0078",
+    "category": "life",
+    "telugu": "ప్రతి అనుకోని మార్పు వెనుక ముందుకు సాగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an unexpected change, there is moving forward waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0079",
+    "category": "life",
+    "telugu": "కొన్ని నెమ్మదైన అడుగు మనకు ప్రతి రోజును గౌరవించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a slow step teach us valuing each day.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -999,5 +999,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0078",
+    "category": "loneliness",
+    "telugu": "ప్రతి మనసులోని మాట వెనుక ప్రశాంతతను వెతకడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the words in our heart, there is finding peace waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0079",
+    "category": "loneliness",
+    "telugu": "కొన్ని దూరమైన మనుషులు మనకు ఓర్పును నేర్పిస్తాయి.",
+    "english": "Some people who drifted away teach us patience.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

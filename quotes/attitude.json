@@ -999,5 +999,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0078",
+    "category": "attitude",
+    "telugu": "ప్రతి నిజాయితీ వెనుక స్పష్టతను దాగి ఉంటుంది.",
+    "english": "Behind every honesty, there is clarity waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0079",
+    "category": "attitude",
+    "telugu": "కొన్ని మన సమయం మనకు మన దారిలో నడవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our time teach us walking our own path.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

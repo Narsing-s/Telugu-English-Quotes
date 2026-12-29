@@ -1541,5 +1541,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0119",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, మిగిలిన జ్ఞాపకాలు ఇచ్చిన క్షమించి ముందుకు సాగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, forgiving and moving on from memories left behind stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0120",
+    "category": "friendship-break",
+    "telugu": "ప్రతి మిగిలిన జ్ఞాపకాలు వెనుక క్షమించి ముందుకు సాగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every memories left behind, there is forgiving and moving on waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0121",
+    "category": "friendship-break",
+    "telugu": "కొన్ని ముగిసిన స్నేహం మనకు హద్దులు పెట్టుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some an ended friendship teach us setting boundaries.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

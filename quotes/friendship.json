@@ -1480,5 +1480,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRI0115",
+    "category": "friendship",
+    "telugu": "కొన్ని పాత స్నేహ బంధం మనకు జీవితాంతం నిలిచే గుర్తును నేర్పిస్తాయి.",
+    "english": "Some an old friendship teach us a lasting memory.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0116",
+    "category": "friendship",
+    "telugu": "కాలం మారినా, పాత స్నేహ బంధం ఇచ్చిన జీవితాంతం నిలిచే గుర్తును మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, a lasting memory from an old friendship stays with us.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRI0117",
+    "category": "friendship",
+    "telugu": "ప్రతి పాత స్నేహ బంధం వెనుక జీవితాంతం నిలిచే గుర్తును దాగి ఉంటుంది.",
+    "english": "Behind every an old friendship, there is a lasting memory waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship",
+    "tags": [
+      "friendship",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

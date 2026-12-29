@@ -999,5 +999,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0078",
+    "category": "family",
+    "telugu": "ప్రతి చిన్న త్యాగాలు వెనుక గౌరవాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every small sacrifices, there is respect waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0079",
+    "category": "family",
+    "telugu": "కొన్ని ఇంటి జ్ఞాపకాలు మనకు మన మూలాలను గుర్తించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some memories of home teach us remembering our roots.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

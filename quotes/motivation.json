@@ -999,5 +999,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0078",
+    "category": "motivation",
+    "telugu": "ప్రతి కలల కోసం చేసే పని వెనుక సమయపాలన విలువను దాగి ఉంటుంది.",
+    "english": "Behind every work toward a dream, there is the value of time waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0079",
+    "category": "motivation",
+    "telugu": "కొన్ని విఫలమైన ప్రయత్నం మనకు ముందుకు వెళ్లే ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some a failed attempt teach us courage to move ahead.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

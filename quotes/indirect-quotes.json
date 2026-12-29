@@ -999,5 +999,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0078",
+    "category": "indirect-quotes",
+    "telugu": "ప్రతి దూరంగా ఉన్న చూపు వెనుక మనకు పాఠం నేర్పుతుంది దాగి ఉంటుంది.",
+    "english": "Behind every a distant glance, there is teaches us a lesson waiting to be understood.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0079",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని చిన్న సంకేతం మనకు మాటలకంటే ఎక్కువ చెబుతుంది నేర్పిస్తాయి.",
+    "english": "Some a subtle sign teach us says more than words.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
