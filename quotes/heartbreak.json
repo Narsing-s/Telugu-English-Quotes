@@ -1025,5 +1025,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "HEA0080",
+    "category": "heartbreak",
+    "telugu": "కాలం మారినా, ఒంటరి రాత్రి ఇచ్చిన ఓర్పుతో ముందుకు సాగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, moving forward patiently from a lonely night stays with us.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "HEA0081",
+    "category": "heartbreak",
+    "telugu": "ప్రతి ఒంటరి రాత్రి వెనుక ఓర్పుతో ముందుకు సాగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a lonely night, there is moving forward patiently waiting to be understood.",
+    "transliteration": "",
+    "mood": "heartbreak",
+    "tags": [
+      "heartbreak",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

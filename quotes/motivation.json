@@ -1025,5 +1025,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0080",
+    "category": "motivation",
+    "telugu": "కాలం మారినా, విఫలమైన ప్రయత్నం ఇచ్చిన ముందుకు వెళ్లే ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, courage to move ahead from a failed attempt stays with us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0081",
+    "category": "motivation",
+    "telugu": "ప్రతి విఫలమైన ప్రయత్నం వెనుక ముందుకు వెళ్లే ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a failed attempt, there is courage to move ahead waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

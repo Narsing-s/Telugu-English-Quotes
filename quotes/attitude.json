@@ -1025,5 +1025,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0080",
+    "category": "attitude",
+    "telugu": "కాలం మారినా, మన సమయం ఇచ్చిన మన దారిలో నడవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, walking our own path from our time stays with us.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0081",
+    "category": "attitude",
+    "telugu": "ప్రతి మన సమయం వెనుక మన దారిలో నడవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our time, there is walking our own path waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

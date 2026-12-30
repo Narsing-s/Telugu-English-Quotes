@@ -1025,5 +1025,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0080",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, దూరమైన మనుషులు ఇచ్చిన ఓర్పును మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, patience from people who drifted away stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0081",
+    "category": "loneliness",
+    "telugu": "ప్రతి దూరమైన మనుషులు వెనుక ఓర్పును దాగి ఉంటుంది.",
+    "english": "Behind every people who drifted away, there is patience waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

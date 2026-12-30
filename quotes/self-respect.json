@@ -1025,5 +1025,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "SEL0080",
+    "category": "self-respect",
+    "telugu": "కాలం మారినా, మన సమయం ఇచ్చిన మనశ్శాంతిని ఎంచుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, choosing peace from our time stays with us.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "SEL0081",
+    "category": "self-respect",
+    "telugu": "ప్రతి మన సమయం వెనుక మనశ్శాంతిని ఎంచుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our time, there is choosing peace waiting to be understood.",
+    "transliteration": "",
+    "mood": "self-respect",
+    "tags": [
+      "self-respect",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

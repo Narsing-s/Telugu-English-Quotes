@@ -1519,5 +1519,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0118",
+    "category": "memories",
+    "telugu": "కొన్ని నిశ్శబ్ద క్షణాలు మనకు ఎదగడానికి ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some silent moments teach us courage to grow.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0119",
+    "category": "memories",
+    "telugu": "కాలం మారినా, నిశ్శబ్ద క్షణాలు ఇచ్చిన ఎదగడానికి ధైర్యాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, courage to grow from silent moments stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0120",
+    "category": "memories",
+    "telugu": "ప్రతి నిశ్శబ్ద క్షణాలు వెనుక ఎదగడానికి ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every silent moments, there is courage to grow waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

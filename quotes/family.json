@@ -1025,5 +1025,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0080",
+    "category": "family",
+    "telugu": "కాలం మారినా, ఇంటి జ్ఞాపకాలు ఇచ్చిన మన మూలాలను గుర్తించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, remembering our roots from memories of home stays with us.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0081",
+    "category": "family",
+    "telugu": "ప్రతి ఇంటి జ్ఞాపకాలు వెనుక మన మూలాలను గుర్తించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every memories of home, there is remembering our roots waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -1580,5 +1580,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0122",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, ముగిసిన స్నేహం ఇచ్చిన హద్దులు పెట్టుకోవడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, setting boundaries from an ended friendship stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0123",
+    "category": "friendship-break",
+    "telugu": "ప్రతి ముగిసిన స్నేహం వెనుక హద్దులు పెట్టుకోవడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every an ended friendship, there is setting boundaries waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0124",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మారిపోయిన మాటలు మనకు మనశ్శాంతిని కాపాడుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some changed words teach us protecting peace of mind.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
