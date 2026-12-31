@@ -1051,5 +1051,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0082",
+    "category": "attitude",
+    "telugu": "కొన్ని మన లక్ష్యం మనకు అవసరమైనప్పుడు మాట్లాడడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our goal teach us speaking when it matters.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0083",
+    "category": "attitude",
+    "telugu": "కాలం మారినా, మన లక్ష్యం ఇచ్చిన అవసరమైనప్పుడు మాట్లాడడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, speaking when it matters from our goal stays with us.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

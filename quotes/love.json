@@ -1545,5 +1545,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LOV0120",
+    "category": "love",
+    "telugu": "ప్రతి గౌరవంతో కూడిన బంధం వెనుక పంచుకోవడంలోని ఆనందాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a respectful bond, there is the joy of sharing waiting to be understood.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0121",
+    "category": "love",
+    "telugu": "కొన్ని నిజమైన ప్రేమ మనకు మనసుకు ప్రశాంతతను నేర్పిస్తాయి.",
+    "english": "Some true love teach us peace to the heart.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LOV0122",
+    "category": "love",
+    "telugu": "కాలం మారినా, నిజమైన ప్రేమ ఇచ్చిన మనసుకు ప్రశాంతతను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, peace to the heart from true love stays with us.",
+    "transliteration": "",
+    "mood": "love",
+    "tags": [
+      "love",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

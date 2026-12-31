@@ -1051,5 +1051,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0082",
+    "category": "loneliness",
+    "telugu": "కొన్ని ఒంటరి ప్రయాణం మనకు అంతరంగ బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some a journey alone teach us inner strength.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0083",
+    "category": "loneliness",
+    "telugu": "కాలం మారినా, ఒంటరి ప్రయాణం ఇచ్చిన అంతరంగ బలాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, inner strength from a journey alone stays with us.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

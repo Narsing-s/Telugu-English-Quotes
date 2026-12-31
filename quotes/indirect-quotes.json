@@ -1051,5 +1051,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "IND0082",
+    "category": "indirect-quotes",
+    "telugu": "కొన్ని నిశ్శబ్ద సమాధానం మనకు మనసులోని నిజాన్ని చూపిస్తుంది నేర్పిస్తాయి.",
+    "english": "Some a silent reply teach us shows the truth in the heart.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "IND0083",
+    "category": "indirect-quotes",
+    "telugu": "కాలం మారినా, నిశ్శబ్ద సమాధానం ఇచ్చిన మనసులోని నిజాన్ని చూపిస్తుంది మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, shows the truth in the heart from a silent reply stays with us.",
+    "transliteration": "",
+    "mood": "indirect-quotes",
+    "tags": [
+      "indirect-quotes",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

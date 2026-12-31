@@ -1558,5 +1558,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0121",
+    "category": "memories",
+    "telugu": "కొన్ని చిన్ననాటి జ్ఞాపకాలు మనకు కాలం విలువను నేర్పిస్తాయి.",
+    "english": "Some childhood memories teach us the value of time.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0122",
+    "category": "memories",
+    "telugu": "కాలం మారినా, చిన్ననాటి జ్ఞాపకాలు ఇచ్చిన కాలం విలువను మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, the value of time from childhood memories stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0123",
+    "category": "memories",
+    "telugu": "ప్రతి చిన్ననాటి జ్ఞాపకాలు వెనుక కాలం విలువను దాగి ఉంటుంది.",
+    "english": "Behind every childhood memories, there is the value of time waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

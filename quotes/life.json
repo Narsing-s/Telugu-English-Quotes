@@ -1051,5 +1051,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0082",
+    "category": "life",
+    "telugu": "కొన్ని మన నిర్ణయం మనకు మార్పును అంగీకరించడాన్ని నేర్పిస్తాయి.",
+    "english": "Some our decision teach us accepting change.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0083",
+    "category": "life",
+    "telugu": "కాలం మారినా, మన నిర్ణయం ఇచ్చిన మార్పును అంగీకరించడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, accepting change from our decision stays with us.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
