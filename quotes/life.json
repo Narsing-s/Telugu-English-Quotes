@@ -1077,5 +1077,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LIF0084",
+    "category": "life",
+    "telugu": "ప్రతి మన నిర్ణయం వెనుక మార్పును అంగీకరించడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our decision, there is accepting change waiting to be understood.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LIF0085",
+    "category": "life",
+    "telugu": "కొన్ని ఓటమి తర్వాతి రోజు మనకు అనుభవం ఇచ్చే జ్ఞానాన్ని నేర్పిస్తాయి.",
+    "english": "Some the day after failure teach us wisdom from experience.",
+    "transliteration": "",
+    "mood": "life",
+    "tags": [
+      "life",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

@@ -1077,5 +1077,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FAM0084",
+    "category": "family",
+    "telugu": "ప్రతి అక్కచెల్లెళ్ల అనుబంధం వెనుక కృతజ్ఞతను దాగి ఉంటుంది.",
+    "english": "Behind every the bond between sisters, there is gratitude waiting to be understood.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FAM0085",
+    "category": "family",
+    "telugu": "కొన్ని అన్నదమ్ముల ప్రేమ మనకు పంచుకోవడంలోని ఆనందాన్ని నేర్పిస్తాయి.",
+    "english": "Some brotherly love teach us the joy of sharing.",
+    "transliteration": "",
+    "mood": "family",
+    "tags": [
+      "family",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

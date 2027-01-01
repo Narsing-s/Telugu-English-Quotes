@@ -1077,5 +1077,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MOT0084",
+    "category": "motivation",
+    "telugu": "ప్రతి నిరంతర సాధన వెనుక మన సామర్థ్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every consistent practice, there is our potential waiting to be understood.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MOT0085",
+    "category": "motivation",
+    "telugu": "కొన్ని మన లక్ష్యం మనకు మనలోని బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some our goal teach us the strength within us.",
+    "transliteration": "",
+    "mood": "motivation",
+    "tags": [
+      "motivation",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

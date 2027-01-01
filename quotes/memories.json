@@ -1597,5 +1597,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "MEM0124",
+    "category": "memories",
+    "telugu": "కొన్ని పాత రోజులు మనకు జీవితానికి అర్థాన్ని నేర్పిస్తాయి.",
+    "english": "Some old days teach us meaning to life.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0125",
+    "category": "memories",
+    "telugu": "కాలం మారినా, పాత రోజులు ఇచ్చిన జీవితానికి అర్థాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, meaning to life from old days stays with us.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "MEM0126",
+    "category": "memories",
+    "telugu": "ప్రతి పాత రోజులు వెనుక జీవితానికి అర్థాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every old days, there is meaning to life waiting to be understood.",
+    "transliteration": "",
+    "mood": "memories",
+    "tags": [
+      "memories",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

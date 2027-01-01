@@ -1077,5 +1077,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "LON0084",
+    "category": "loneliness",
+    "telugu": "ప్రతి ఒంటరి ప్రయాణం వెనుక అంతరంగ బలాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every a journey alone, there is inner strength waiting to be understood.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "LON0085",
+    "category": "loneliness",
+    "telugu": "కొన్ని నిశ్శబ్ద రాత్రి మనకు మనసును వినడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a quiet night teach us listening to ourselves.",
+    "transliteration": "",
+    "mood": "loneliness",
+    "tags": [
+      "loneliness",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

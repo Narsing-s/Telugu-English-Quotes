@@ -1077,5 +1077,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "ATT0084",
+    "category": "attitude",
+    "telugu": "ప్రతి మన లక్ష్యం వెనుక అవసరమైనప్పుడు మాట్లాడడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every our goal, there is speaking when it matters waiting to be understood.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "ATT0085",
+    "category": "attitude",
+    "telugu": "కొన్ని ధైర్యమైన అడుగు మనకు ధైర్యాన్ని నేర్పిస్తాయి.",
+    "english": "Some a bold step teach us courage.",
+    "transliteration": "",
+    "mood": "attitude",
+    "tags": [
+      "attitude",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]

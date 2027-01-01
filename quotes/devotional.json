@@ -1077,5 +1077,31 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "DEV0084",
+    "category": "devotional",
+    "telugu": "ప్రతి ధర్మ మార్గం వెనుక కష్టాలను ఎదుర్కొనే ధైర్యాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every the path of dharma, there is courage to face hardship waiting to be understood.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "DEV0085",
+    "category": "devotional",
+    "telugu": "కొన్ని దైవ స్మరణ మనకు అంతరంగ బలాన్ని నేర్పిస్తాయి.",
+    "english": "Some remembrance of the divine teach us inner strength.",
+    "transliteration": "",
+    "mood": "devotional",
+    "tags": [
+      "devotional",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
