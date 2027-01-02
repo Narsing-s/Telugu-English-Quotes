@@ -1697,5 +1697,44 @@
       "telugu-quotes",
       "daily"
     ]
+  },
+  {
+    "id": "FRB0131",
+    "category": "friendship-break",
+    "telugu": "కాలం మారినా, చెదిరిన నమ్మకం ఇచ్చిన ఒంటరిగా ఎదగడాన్ని మనలో నిలిచిపోతుంది.",
+    "english": "Even as time changes, growing independently from broken trust stays with us.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0132",
+    "category": "friendship-break",
+    "telugu": "ప్రతి చెదిరిన నమ్మకం వెనుక ఒంటరిగా ఎదగడాన్ని దాగి ఉంటుంది.",
+    "english": "Behind every broken trust, there is growing independently waiting to be understood.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
+  },
+  {
+    "id": "FRB0133",
+    "category": "friendship-break",
+    "telugu": "కొన్ని మౌనంగా మారిన బంధం మనకు గతం నుంచి నేర్చుకోవడాన్ని నేర్పిస్తాయి.",
+    "english": "Some a silent bond teach us learning from the past.",
+    "transliteration": "",
+    "mood": "friendship-break",
+    "tags": [
+      "friendship-break",
+      "telugu-quotes",
+      "daily"
+    ]
   }
 ]
